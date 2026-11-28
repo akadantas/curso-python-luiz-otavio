@@ -1,0 +1,5 @@
+print(int("1"), type(int('1')))
+print(float("10320") + 45.4332)
+print(type(float('1') + 1))
+print(bool(' '))
+print(str(10) + "b")
