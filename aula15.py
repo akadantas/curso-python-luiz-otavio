@@ -12,3 +12,5 @@ if n1 and n2 .isnumeric():
 else:
     print("Digite um número valido.")
 
+# Teste de sincronizacao automatica
+
