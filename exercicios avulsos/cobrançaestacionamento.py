@@ -1,0 +1,4 @@
+#Exercicio if elif e else
+
+nome=input('Digite o seu nome: ')
+carro=input('Digite o modelo do seu carro: ')
