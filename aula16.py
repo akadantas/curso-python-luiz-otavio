@@ -11,19 +11,19 @@ if pontosint < 0:
 
 elif pontosint >=1000:
     print(f'Nome: {nome}')
-    print('Classificação: {}')
+    print('Classificação: Especialista')
 
 elif pontosint >=500:
     print(f'Nome: {nome}')
-    print('Classificação: Intermediario')
-
-elif pontosint >=200:
-    print(f'Nome: {nome}')
     print('Classificação: Avançado')
 
-elif pontosint >=99:
+elif pontosint >=100:
     print(f'Nome: {nome}')
-    print('Classificação: Especialista')
+    print('Classificação: Intermediario')
+
+elif pontosint >=0:
+    print(f'Nome: {nome}')
+    print('Classificação: Iniciante')
 
 else:
     print(f'Nome: {nome}')
