@@ -9,3 +9,4 @@ pontosint=int(pontos)
 if pontosint < 0:
     print('Pontuação invalida...')
 
+elif pontosint >
