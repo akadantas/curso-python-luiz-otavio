@@ -1,3 +1,5 @@
+#uso do debugger
+
 condicao1= False
 condicao2= True
 condicao3= False
