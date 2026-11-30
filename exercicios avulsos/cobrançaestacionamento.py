@@ -7,4 +7,6 @@ horas=input('Digite quantas horas o seu carro ficou estacionado: ')
 horasint=int(horas)
 
 if horasint >= 10:
-    print(f'')
+    print(f'Nome: {nome}')
+    print(f'Modelo do carro: {carro}')
+    
