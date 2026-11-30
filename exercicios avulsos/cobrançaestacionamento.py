@@ -34,5 +34,6 @@ elif horasint==1:
     print(f'Modelo do carro: {carro}')
     print('Valor a pagar: R$5')
 
-else
+else horasint < 0:
+    print('TEMPO INVÁLIDO')
 
