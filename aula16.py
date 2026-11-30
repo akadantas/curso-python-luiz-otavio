@@ -24,4 +24,8 @@ elif pontosint >=500:
 
 elif pontosint >=1000:
     print(f'Nome: {nome}')
-    print('Classificação: ')
+    print('Classificação: Especialista')
+
+else:
+    print(f'Nome: {nome}')
+    print('VOCÊ É UM ')
