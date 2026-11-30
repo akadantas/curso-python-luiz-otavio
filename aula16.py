@@ -15,4 +15,6 @@ elif pontosint >=0:
     print(f'Classificação: {classi}')
 
 elif pontosint >=100:
-    classi
+    classi='Intermediario'
+    print(f'Nome: {nome}')
+    print()
