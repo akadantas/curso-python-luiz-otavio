@@ -12,4 +12,5 @@ if pontosint < 0:
 elif pontosint >=0:
     classi='Iniciante'
     print(f'Nome: {nome}')
-    print(f'Seus pontos: {}')
+    print(f'Classificação: {classi}')
+
