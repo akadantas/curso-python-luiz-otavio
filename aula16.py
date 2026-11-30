@@ -9,20 +9,19 @@ pontosint=int(pontos)
 if pontosint < 0:
     print('Pontuação invalida...')
 
-elif pontosint >=0:
-    classi='Iniciante'
+elif pontosint >=1000:
     print(f'Nome: {nome}')
-    print(f'Classificação: {classi}')
-
-elif pontosint >=100:
-    print(f'Nome: {nome}')
-    print('Classificação: Intermediario')
+    print('Classificação: {}')
 
 elif pontosint >=500:
     print(f'Nome: {nome}')
+    print('Classificação: Intermediario')
+
+elif pontosint >=200:
+    print(f'Nome: {nome}')
     print('Classificação: Avançado')
 
-elif pontosint >=1000:
+elif pontosint >=99:
     print(f'Nome: {nome}')
     print('Classificação: Especialista')
 
