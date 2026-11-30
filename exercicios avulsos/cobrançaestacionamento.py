@@ -2,4 +2,5 @@
 
 nome=input('Digite o seu nome: ')
 carro=input('Digite o modelo do seu carro: ')
-horas=input('Digite quantas horas o seu carro')
+horas=input('Digite quantas horas o seu carro ficou estacionado: ')
+
