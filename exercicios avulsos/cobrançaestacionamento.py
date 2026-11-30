@@ -6,3 +6,4 @@ horas=input('Digite quantas horas o seu carro ficou estacionado: ')
 
 horasint=int(horas)
 
+if horasint >
