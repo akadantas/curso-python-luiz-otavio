@@ -4,10 +4,10 @@
 
 nome=input('Digite o seu nome: ')
 pontos=int(input('Digite a quantidade de pontos que você tem: '))
-entrada
+pontosint=int(pontos)
 
-if pontos.isnumeric():
-    pontos < 0
+if pontosint.isnumeric():
+    pontosint < 0
 
     print('Pontuação invalida...')
 
