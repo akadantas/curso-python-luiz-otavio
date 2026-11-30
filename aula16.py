@@ -18,4 +18,8 @@ elif pontosint >=100:
     print(f'Nome: {nome}')
     print('Classificação: Intermediario')
 
-elif pontosint 
+elif pontosint >=500:
+    print(f'Nome: {nome}')
+    print('Classificação: Avançado')
+
+elif pont
