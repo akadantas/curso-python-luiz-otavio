@@ -9,4 +9,6 @@ horasint=int(horas)
 if horasint >= 10:
     print(f'Nome: {nome}')
     print(f'Modelo do carro: {carro}')
-    print(f'')
+    print(f'Valor a pagar: R$40')
+
+elif horasint >=  
