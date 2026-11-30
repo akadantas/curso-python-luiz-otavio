@@ -6,9 +6,10 @@ horas=input('Digite quantas horas o seu carro ficou estacionado: ')
 
 horasint=int(horas)
 
-if horasint >= 10:
+if horasint >= 11:
     print(f'Nome: {nome}')
     print(f'Modelo do carro: {carro}')
+    print('TEMPO PROLONGADO')
     print(f'Valor a pagar: R$40')
 
 elif horasint >= 6:
