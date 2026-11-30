@@ -25,6 +25,6 @@ elif pontosint >=0:
     print(f'Nome: {nome}')
     print('Classificação: Iniciante')
 
-else:
+else pontosint >=2500
     print(f'Nome: {nome}')
     print('VOCÊ É UM LENDÁRIO :[]')
