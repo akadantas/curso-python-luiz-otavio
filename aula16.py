@@ -14,3 +14,5 @@ elif pontosint >=0:
     print(f'Nome: {nome}')
     print(f'Classificação: {classi}')
 
+elif pontosint >=100:
+    classi
