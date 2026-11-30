@@ -14,4 +14,7 @@ if horasint >= 10:
 elif horasint >= 6:
     print(f'Nome: {nome}')
     print(f'Modelo do carro: {carro}')
-    print('Valor a pagar: ') 
+    print('Valor a pagar: R$25')
+
+elif horasint >= 4:
+    print() 
