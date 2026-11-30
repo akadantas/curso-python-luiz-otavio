@@ -29,8 +29,10 @@ elif horasint >= 2:
     print(f'Modelo do carro: {carro}')
     print(f'Valor a pagar: R$10')
 
-else: 
+elif horasint==1: 
     print(f'Nome: {nome}')
     print(f'Modelo do carro: {carro}')
     print('Valor a pagar: R$5')
+
+else
 
