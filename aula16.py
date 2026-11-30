@@ -10,4 +10,4 @@ if pontos.isnumeric():
     pontos < 0
 
     print('Pontuação invalida...')
-    
+
