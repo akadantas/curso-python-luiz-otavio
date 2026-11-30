@@ -1,11 +1,12 @@
 #Exercicio if elif e else
-
+import os
 
 nome=input('Digite o seu nome: ')
 carro=input('Digite o modelo do seu carro: ')
 horas=input('Digite quantas horas o seu carro ficou estacionado: ')
-
 horasint=int(horas)
+
+os.system("cls" if os.name == "nt" else "clear")
 
 if horasint >= 11:
     print(f'Nome: {nome}')
