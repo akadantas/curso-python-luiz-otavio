@@ -27,4 +27,4 @@ elif horasint >= 2:
     print(f'Valor a pagar: R$10')
 
 else: 
-    
+    print(f'Nome{}')
