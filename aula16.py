@@ -10,5 +10,6 @@ if pontosint < 0:
     print('Pontuação invalida...')
 
 elif pontosint >=0:
+    classi='Iniciante'
     print(f'Nome: {nome}')
-    print(f'')
+    print(f'Seus pontos: {}')
