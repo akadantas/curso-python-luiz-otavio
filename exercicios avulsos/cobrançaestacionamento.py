@@ -38,6 +38,7 @@ elif horasint == 0:
 
 else:
     print(f'Nome: {nome}')
-        print(f'Modelo do carro: {carro}')
+    print(f'Modelo do carro: {carro}')
+    print(f'Valor a pagar: R$5')
 
 
