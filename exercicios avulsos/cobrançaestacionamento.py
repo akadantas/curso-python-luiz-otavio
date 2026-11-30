@@ -21,4 +21,7 @@ elif horasint >= 4:
     print(f'Modelo do carro: {carro}')
     print('Valor a pagar: R$15')
 
-elif horasint >= 2: 
+elif horasint >= 2:
+    print(f'Nome: {nome}')
+    print(f'Modelo do carro: {carro}')
+    print(f'Valor a pagar: ') 
