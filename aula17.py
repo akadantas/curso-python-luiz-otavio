@@ -19,3 +19,8 @@ elif condicao4:
 
 else:
     print('Nenhum codigo foi ativado.')
+
+if 10 == 10:
+    print('Outro if')
+
+print('Fora do if')
