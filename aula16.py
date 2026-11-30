@@ -28,4 +28,4 @@ elif pontosint >=1000:
 
 else:
     print(f'Nome: {nome}')
-    print('VOCÊ É UM ')
+    print('VOCÊ É UM LENDÁRIO ()')
