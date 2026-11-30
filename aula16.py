@@ -3,8 +3,8 @@
 #exercicio basico sobre 
 
 nome=input('Digite o seu nome: ')
-pontos=input('Digite a quantidade de pontos que você tem: ')
-int=int(pontos)
+pontos=int(input('Digite a quantidade de pontos que você tem: '))
+
 
 if pontos.isnumeric():
     pontos < 0
