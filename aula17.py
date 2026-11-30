@@ -12,4 +12,10 @@ elif condicao2:
     print('Codigo 2 ativado')
 
 elif condicao3:
-    print('')
+    print('Codigo 3 ativado')
+
+elif condicao4:
+    print('Codigo 4 ativado')
+
+else:
+    print('Nenhum codigo foi ativado.')
