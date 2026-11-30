@@ -7,5 +7,4 @@ pontos=input('Digite a quantidade de pontos que você tem: ')
 
 if pontos.isnumeric():
     int=int(pontos)
-
-    cn=
+    pontos
