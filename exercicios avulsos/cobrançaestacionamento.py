@@ -33,12 +33,11 @@ elif horasint >= 2:
     print(f'Valor a pagar: R$10')
 
 
-elif horasint == 1:
-    print(f'Nome: {nome}')
-    print(f'Modelo do carro: {carro}')
-    print('Valor a pagar: R$5')
+elif horasint == 0:
+    print('TEMPO INVÁLIDO')
 
 else:
-    print('TEMPO INVÁLIDO')
+    print(f'Nome: {nome}')
+        print(f'Modelo do carro: {carro}')
 
 
