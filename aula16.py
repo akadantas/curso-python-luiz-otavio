@@ -2,4 +2,6 @@
 
 #exercicio basico sobre 
 
-nome=input("")
+nome=input('Digite o seu nome: ')
+pontos=input('Digite a quantidade de pontos que você tem: ')
+
