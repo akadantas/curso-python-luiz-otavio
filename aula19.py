@@ -17,5 +17,5 @@ diferente = 'a' != 'b'
 
 #uso do if nos operadores
 
-if 2 > 1:
+if 2 >= 2:
     print('FUNCIONA')
