@@ -1,6 +1,5 @@
 nome=input('Digite o nome do seu aluno: ')
-n1=input('Digite a primeira nota: ')
-n2=input('Digite a segunda nota: ')
-notasoma(n1, n2)
+n1=input(int('Digite a primeira nota: '))
+n2=input(int('Digite a segunda nota: '))
 
-print(notasint)
+
