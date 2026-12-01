@@ -8,4 +8,4 @@ elif primeiro > segundo:
     print(f'O {primeiro=} é o maior')
 
 else: 
-    print(f'O {segundo=}')
+    print(f'O {segundo=} é o maior.')
