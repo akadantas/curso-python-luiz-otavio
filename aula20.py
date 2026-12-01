@@ -5,4 +5,7 @@ if primeiro == segundo:
     print(f'Os dois valores são iguais.')
 
 elif primeiro > segundo:
-    print(f'O primeiro valor é o maior')
+    print(f'O {primeiro=} é o maior')
+
+else: 
+    print(f'O {segundo=}')
