@@ -1,4 +1,5 @@
 primeiro=input('Digite um valor: ')
 segundo=input('Digite um valor: ') 
 
-if primeiro > segundo
+if primeiro > segundo:
+    print(f'O valor {primeiro=} é maior')
