@@ -25,4 +25,4 @@ else:
     print(f'Aluno: {nome}')
     print(f'Média: {media}')
     print(f'Frequência: {freq}')
-    print(
+    print('Situação ---> REPROVADO')
