@@ -10,7 +10,7 @@ media= soma / 2
 os.system('cls' if os.name == 'nt' else 'clear')
 
 resultado= 5*'=' 'RESULTADO' '='*5
-if media < 5 and freq < 75:
+if media < 5 or freq < 75:
     print(f'Aluno: {nome}')
     print(f'Média: {media}')
     print(f'Frequência: {freq}')
