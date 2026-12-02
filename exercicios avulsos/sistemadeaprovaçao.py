@@ -22,4 +22,5 @@ elif media >= 5 and media < 7 and freq >= 75:
     print('Situação ---> APROVADO')
 
 else:
-    
+    print(f'Aluno: {nome}')
+    print()
