@@ -1,3 +1,5 @@
+import os
+
 nome=input('Digite o nome do seu aluno: ')
 n1=int(input('Digite a primeira nota: '))
 n2=int(input('Digite a segunda nota: '))
