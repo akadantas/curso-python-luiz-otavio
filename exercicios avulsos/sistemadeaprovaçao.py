@@ -4,10 +4,9 @@ nome=input('Digite o nome do seu aluno: ')
 n1=int(input('Digite a primeira nota: '))
 n2=int(input('Digite a segunda nota: '))
 freq=int(input('Digite sua frenquencia em porcentagem: '))
+media= n1 + n2 / 2
 
-
- os.system('cls' if os.name == 'nt' else 'clear')
-
+os.system('cls' if os.name == 'nt' else 'clear')
 
 resultado= 5*'=' 'RESULTADO' '='*5
 
