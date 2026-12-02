@@ -12,3 +12,5 @@ resultado= 5*'=' 'RESULTADO' '='*5
 if media < 5 and freq < 75:
     print(f'Aluno: {nome}')
     print(f'Média: {media}')
+    print(f'Frequência: {freq}')
+    
