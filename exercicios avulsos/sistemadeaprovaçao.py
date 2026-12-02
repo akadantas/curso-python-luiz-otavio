@@ -15,4 +15,4 @@ if media < 5 and freq < 75:
     print(f'Frequência: {freq}')
     print('Situação ---> APROVADO')
 
-elif media <= 6
+elif media <= 6 and freq >= 75:
