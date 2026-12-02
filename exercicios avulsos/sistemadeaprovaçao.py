@@ -8,5 +8,7 @@ media= n1 + n2 / 2
 
 os.system('cls' if os.name == 'nt' else 'clear')
 
+
 resultado= 5*'=' 'RESULTADO' '='*5
 
+if media >= 7 and freq
