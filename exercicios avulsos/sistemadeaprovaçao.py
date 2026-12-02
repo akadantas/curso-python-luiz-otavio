@@ -5,5 +5,9 @@ n1=int(input('Digite a primeira nota: '))
 n2=int(input('Digite a segunda nota: '))
 freq=int(input('Digite sua frenquencia em porcentagem: '))
 
+
+ os.system('cls' if os.name == 'nt' else 'clear')
+
+
 resultado= 5*'=' 'RESULTADO' '='*5
 
