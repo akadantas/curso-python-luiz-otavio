@@ -11,21 +11,21 @@ os.system('cls' if os.name == 'nt' else 'clear')
 
 
 if media < 5 or freq < 75:
-    resultado= 5*'=' 'RESULTADO' '='*5
+    resultado= 5*'=' + 'RESULTADO' + '='*5
     print(f'Aluno: {nome}')
     print(f'Média: {media}')
     print(f'Frequência: {freq}')
     print('Situação ---> REPROVADO')
 
 elif media >= 5 and media < 7 and freq >= 75:
-    resultado= 5*'=' 'RESULTADO' '='*5
+    resultado= 5*'=' + 'RESULTADO' + '='*5
     print(f'Aluno: {nome}')
     print(f'Média: {media}')
     print(f'Frequência: {freq}')
     print('Situação ---> RECUPERAÇÃO')
 
 else:
-    resultado= 5*'=' 'RESULTADO' '='*5
+    resultado= 5*'=' + 'RESULTADO' + '='*5
     print(f'Aluno: {nome}')
     print(f'Média: {media}')
     print(f'Frequência: {freq}')
