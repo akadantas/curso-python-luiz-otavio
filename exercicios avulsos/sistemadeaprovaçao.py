@@ -18,4 +18,5 @@ if media < 5 and freq < 75:
 elif media >= 5 and media < 7 and freq >= 75:
     print(f'Aluno: {aluno}')
     print(f'Média: {media}')
-    
+    print(f'Frequência: {freq}')
+    print('Situação')
