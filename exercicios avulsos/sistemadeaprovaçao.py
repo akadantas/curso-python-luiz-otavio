@@ -11,5 +11,4 @@ os.system('cls' if os.name == 'nt' else 'clear')
 
 resultado= 5*'=' 'RESULTADO' '='*5
 
-if 
-elif media >= 7 and freq >= 75:
+
