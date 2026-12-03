@@ -5,4 +5,4 @@ email=input('Digite seu email: ')
 
 
 if '@' in email and '.' in email:
-    print('Seu email é valido
+    print('Seu email é valido')
