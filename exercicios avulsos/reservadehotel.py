@@ -36,20 +36,20 @@ if idade >= 18 or autoriza == 'S':
         total = subtotal - desconto
 
     else:
-        ...
+        print('========= RESULTADO =========')
+    print(f'Nome: {nome}')
+    print(f'Quantidade de noites: {nt}')
+    print(f'Valor das diárias: R${valornoite:.2f}')
+    print(f'Valor do café da manha: R${cafedamanha:.2f}')
+    print(f'Subtotal: R${subtotal:.2f}')
+    print(f'Valor do desconto: R${desconto:.2f}')
+    print(f'Total da Hospedagem: R${total:.2f}')
         
 
 else:
     print('Reserva de quarto negada.')
             
-print('========= RESULTADO =========')
-print(f'Nome: {nome}')
-print(f'Quantidade de noites: {nt}')
-print(f'Valor das diárias: R${valornoite:.2f}')
-print(f'Valor do café da manha: R${cafedamanha.2f}')
-print(f'Subtotal: R${subtotal:.2f}')
-print(f'Valor do desconto: R${desconto:.2f}')
-print(f'Total da Hospedagem: R')
+
 
     
 
