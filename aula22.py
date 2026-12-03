@@ -12,11 +12,11 @@ negado:(f'''==== RESULTADO ====
 Nome: {nome}
 Acesso: NEGADO''')
 
-
-
 if intidade < 18:
     auth=input('Você possui uma autorização? S/N: ').upper()
 
+if intidade >= 18 or auth == 'S':
+    print(permitido)
 
 else:
     print(negado)
