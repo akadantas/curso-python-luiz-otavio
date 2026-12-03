@@ -4,4 +4,4 @@ nome=input('Digite seu nome: ')
 valor=float('Digite o valor da sua compra: R$')
 cad=input('Você possui cadastro na nossa loja?: ')
 
-if valor <= 200 
+if valor < 200:
