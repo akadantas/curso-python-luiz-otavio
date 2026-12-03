@@ -6,13 +6,12 @@ intidade=int(idade)
 permitido=(f'''==== RESULTADO ====
 Nome: {nome}
 Acesso: PERMITIDO''')
-auth=input('')
+
 
 if intidade < 18:
-    auth=input('Você possui uma autorização? S/N: ').upper()
 
-if auth=='S' or intidade >= 18:
-        print(permitido)
+    
+    auth=input('Você possui uma autorização? S/N: ').upper()
 
 
 else:
