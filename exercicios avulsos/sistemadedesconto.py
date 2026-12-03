@@ -10,7 +10,8 @@ Desconto: CONCEDIDO''')
 
 dn=(f'''Nome: {nome}
 Valor da comprar: {valor}
-Desconto''')
+Desconto: NEGADO''')
+
 if valor < 200 or cad == 'S':
 
 
