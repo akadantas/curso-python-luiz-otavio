@@ -8,5 +8,8 @@ if '@' in email and '.' in email and ' ' not in email:
     print(f'Olá, {nome}.  ')
     print(f'Seu email {email} é valido')
 
+
+
 else:
+    print()
     print('Seu email não é valido. Tente novamente.')
