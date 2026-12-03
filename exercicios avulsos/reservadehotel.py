@@ -10,6 +10,7 @@ if idade >= 18:
     cf=input('Você deseja café da manha? S/N: ').upper()
     fidelidade=input('Você tem cadastro de fidelidade? S/N: ').upper()
 
-        if nt 
+    if nt < 0:
+        print('Quantidade invalidas de noites')
 
 
