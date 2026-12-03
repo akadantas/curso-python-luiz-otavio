@@ -13,4 +13,6 @@ if not (idade  < 18) and ingresso == 'S':
 if idade >= 18 and ingresso == 'N':
     lista_convidados=input('Você está na lista de convidados? S/N: ')
 
+    
+
 
