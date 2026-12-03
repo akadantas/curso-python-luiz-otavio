@@ -4,7 +4,9 @@ nome=input('Digite seu nome: ')
 valor=float('Digite o valor da sua compra: R$')
 cad=input('Você possui cadastro na nossa loja?: ').upper()
 
-ds=(''''''
+ds=(f'''Nome: {nome}
+Valor da compra: {valor}
+Desconto: CONCEDIDO''')
 
 if valor < 200 or cad == 'S':
 
