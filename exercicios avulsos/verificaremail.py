@@ -3,3 +3,4 @@
 nome=input('Digite seu nome: ')
 email=input('Digite seu email: ')
 
+if email n
