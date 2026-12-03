@@ -32,12 +32,12 @@ if idade >= 18 or autoriza == 'S':
     subtotal = valor_diarias + valor_cafe
 
     if nt >= 5 or fidelidade == 'S':
-        total = subtotal - desconto
+        desconto * 
 
     else:
         desconto=0
 
-        total= subt
+        total= subtotal - desconto
         print('\n========= RESULTADO =========')
     print(f'Nome: {nome}')
     print(f'Quantidade de noites: {nt}')
