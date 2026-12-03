@@ -8,10 +8,8 @@ Nome: {nome}
 Acesso: PERMITIDO''')
 
 
-if intidade >=18 or auth=='S':
-
-
-auth=input('Você possui uma autorização? S/N: ').upper()
+if intidade < 18:
+    auth=input('Você possui uma autorização? S/N: ').upper()
 
 
 else:
