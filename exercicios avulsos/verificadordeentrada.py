@@ -6,5 +6,6 @@ idade=int('Digite sua idade: ')
 ingresso= 'N'
 lista_convidados= 'N'
 
+ingresso=input('Você possui um igresso')
 
 
