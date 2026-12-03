@@ -34,7 +34,7 @@ if idade >= 18 or autoriza == 'S':
             valor_cafe = 0
 
     subtotal = valor_diarias + valor_cafe
-    desconto = subtotal * 0.10
+
 
     else:
         print('\n========= RESULTADO =========')
