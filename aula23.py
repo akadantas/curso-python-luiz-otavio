@@ -2,3 +2,5 @@
 # exemplo
 # not true = false
 # not false = true
+
+nome=str('JOSÉ)
