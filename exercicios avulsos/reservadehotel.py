@@ -8,6 +8,7 @@ autoriza= 'N'
 if idade < 18:
     print('Você é menor de idade.')
     autoriza=input('Você possui autorização? S/N')
+    if autoriza ==
 
 if idade >= 18 or autoriza == 'S':
     nt=int(input('Quantas noites você pretende ficar?: '))
