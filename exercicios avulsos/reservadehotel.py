@@ -25,7 +25,8 @@ if idade >= 18 or autoriza == 'S':
     else:
         valortotal= nt * valornoite
         if cf == 'S':
-            
+            valor = subtotal
+
 
 else:
     print('Reserva de quarto negada.')
