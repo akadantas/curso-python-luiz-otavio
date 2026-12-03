@@ -22,10 +22,3 @@ elif idade >= 18 and ingresso == 'N':
 else: 
     print('Entrada negada.')
 
-
-
-
-
-
-
-
