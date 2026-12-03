@@ -38,7 +38,7 @@ if idade >= 18 or autoriza == 'S':
     else:
         print('========= RESULTADO =========')
         print(f'Nome: {nome}')
-        print(f'Idade: {idade}')
+        print(f'Quantidade de noites: ')
 
 else:
     print('Reserva de quarto negada.')
