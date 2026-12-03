@@ -45,9 +45,10 @@ else:
 print('========= RESULTADO =========')
 print(f'Nome: {nome}')
 print(f'Quantidade de noites: {nt}')
-print(f'Valor das diárias: R${valornoite}')
-print(f'Valor do café da manha: R${cafedamanha}')
-print(f'Você conseguiu um desconto de ')
+print(f'Valor das diárias: R${valornoite:.2f}')
+print(f'Valor do café da manha: R${cafedamanha.2f}')
+print(f'Subtotal = {subtotal:.2f}')
+print(f'Valor do desconto ')
 
     
 
