@@ -8,5 +8,3 @@ fidelidade= 'N'
 if idade >= 18:
     nt=int(input('Quantas noites você pretende ficar?: '))
 
-
-else:
