@@ -42,11 +42,11 @@ if idade >= 18 or autoriza == 'S':
 else:
     print('Reserva de quarto negada.')
             
- print('========= RESULTADO =========')
-        print(f'Nome: {nome}')
-        print(f'Quantidade de noites: {nt}')
-        print(f'Valor das diárias: R${valornoite}')
-        print(f'Valor do café da manha: R${cafedamanha}')   
+print('========= RESULTADO =========')
+print(f'Nome: {nome}')
+print(f'Quantidade de noites: {nt}')
+print(f'Valor das diárias: R${valornoite}')
+print(f'Valor do café da manha: R${cafedamanha}')   
 
 
     
