@@ -2,12 +2,12 @@
 
 nome=input('Digite seu nome: ')
 idade=int('Digite sua idade: ')
-ingresso=input('Você possui um ingresso?: ')
+ingresso=input('Você possui um ingresso? S/N: ').upper()
 
 ingresso= 'N'
 lista_convidados= 'N'
 
-
-lista_convidados=input('Você esta na lista de convidados?: ')
+if idade >= 18 and ingresso == 'S':
+    
 
 
