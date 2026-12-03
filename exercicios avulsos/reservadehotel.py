@@ -6,4 +6,5 @@ idade=int(input('Digite a sua idade: '))
 #continuidade caso seja maior
 
 if idade >= 18:
+    nt=int(input('Quantas noites você pretende ficar?: '))
     
