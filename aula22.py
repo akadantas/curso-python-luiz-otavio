@@ -9,3 +9,5 @@ if intidade < 18:
 
     if intidade >= 18 or auth=='S':
         print('FUNCIONA')
+
+        
