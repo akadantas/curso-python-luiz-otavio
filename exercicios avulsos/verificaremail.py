@@ -11,5 +11,7 @@ if '@' in email and '.' in email and ' ' not in email:
 
 
 else:
-    print()
+    print('===== RESULTADO =====')
+    print(f'Olá, {nome}')
     print('Seu email não é valido. Tente novamente.')
+    print('=====================')
