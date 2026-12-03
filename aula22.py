@@ -8,10 +8,12 @@ if intidade < 18:
     auth=input('Você possui uma autorização? S/N: ').isupper()
 
     if intidade >= 18 or auth=='S':
-        pass
+        nome:
+
 
 else:
-    print('VOCÊ NÃO PODE ENTRAR!')
+    print(f'Nome: {nome}')
+    print(f'Acesso: NEGADO')
 
 
 
