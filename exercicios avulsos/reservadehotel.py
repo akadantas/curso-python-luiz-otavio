@@ -36,7 +36,7 @@ if idade >= 18 or autoriza == 'S':
         total = subtotal - desconto
 
     else:
-        
+        print('========= RESULTADO =========
 
 else:
     print('Reserva de quarto negada.')
