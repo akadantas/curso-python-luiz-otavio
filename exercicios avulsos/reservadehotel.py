@@ -13,4 +13,7 @@ if idade >= 18:
     if nt < 0:
         print('Quantidade invalidas de noites')
 
+    elif idade < 18:
+        print('Voc')
+
 
