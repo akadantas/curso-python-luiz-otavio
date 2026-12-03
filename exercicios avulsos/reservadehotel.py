@@ -40,7 +40,7 @@ if idade >= 18 or autoriza == 'S':
         print(f'Nome: {nome}')
         print(f'Quantidade de noites: {nt}')
         print(f'Valor das diárias: R${valornoite}')
-        print(f'Valor do café da manha: ')
+        print(f'Valor do café da manha: R${cafedamanha}')
 
 else:
     print('Reserva de quarto negada.')
