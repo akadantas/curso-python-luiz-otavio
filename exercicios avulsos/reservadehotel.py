@@ -32,6 +32,7 @@ if idade >= 18 or autoriza == 'S':
 
         subtotal = valortotal + valor_cafe
 
+    if nt >= 5
 
 else:
     print('Reserva de quarto negada.')
