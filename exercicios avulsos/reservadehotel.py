@@ -30,7 +30,7 @@ if idade >= 18 or autoriza == 'S':
         else:
             valor_cafe = 0
 
-        subtotal = valortotal + valor_cafe
+        subtotal = valor_diarias + valor_cafe
 
     if nt >= 5 or fidelidade == 'S':
         total = subtotal - desconto
