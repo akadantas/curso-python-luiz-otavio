@@ -18,3 +18,6 @@ if valor < 200 or cad == 'S':
 if valor >= 200:
     print(ds)
 
+else:
+    print(dn)
+
