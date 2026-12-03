@@ -3,11 +3,12 @@
 # not true = false
 # not false = true
 
-nome=str('JOSÉ')
+nome=str('damiao')
 
 if not nome == 'damiao':
     print('NAO É DAMIAO')
 
-elif not nome == 'JOSÉ'
+elif not nome == 'JOSÉ':
+    print('nao é josé')
 
 
