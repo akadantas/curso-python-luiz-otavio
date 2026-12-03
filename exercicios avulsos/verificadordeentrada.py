@@ -6,7 +6,7 @@ ingresso=input('Você possui um ingresso? S/N: ').upper()
 
 lista_convidados= 'N'
 
-if not (idade  < 18) and ingresso == 'S' or lista_convidados == 'S':
+if not (idade  < 18) and (ingresso == 'S' or lista_convidados == 'S'):
     print('==== RESULTADO ====')
     print('Entrada permitida')
 
@@ -20,6 +20,7 @@ elif idade >= 18 and ingresso == 'N':
         print('Entrada negada.')
 
 else: 
+    print('Entrada negada.')
 
 
 
