@@ -25,7 +25,12 @@ if idade >= 18 or autoriza == 'S':
     else:
         valortotal= nt * valornoite
         if cf == 'S':
-            valor
+            valor_cafe = nt * cafedamanha
+
+        else:
+            valor_cafe = 0
+
+        subtotal = valortotal + valor_cafe
 
 
 else:
