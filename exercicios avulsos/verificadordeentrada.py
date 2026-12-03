@@ -11,6 +11,6 @@ if not (idade  < 18) and ingresso == 'S':
     print('Entrada permitida')
 
 if idade >= 18 and ingresso == 'N':
-    lista_convidados=input('Você esta')
+    lista_convidados=input('Você está na lista de convidados? S/N: ')
 
 
