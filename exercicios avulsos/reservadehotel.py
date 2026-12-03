@@ -19,6 +19,7 @@ if idade >= 18 or autoriza == 'S':
     if nt <= 0:
         print('Quantidade invalidas de noites')
 
+    elif
     
 
 
