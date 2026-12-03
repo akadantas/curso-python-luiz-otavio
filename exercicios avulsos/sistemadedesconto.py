@@ -15,3 +15,6 @@ Desconto: NEGADO''')
 if valor < 200 or cad == 'S':
     print(ds)
 
+if valor >= 200:
+    print(ds)
+
