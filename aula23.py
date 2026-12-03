@@ -5,7 +5,9 @@
 
 nome=str('JOSÉ')
 
-if nome not == 'Damião':
+if not nome == 'damiao':
     print('NAO É DAMIAO')
+
+elif not nome == 'JOSÉ'
 
 
