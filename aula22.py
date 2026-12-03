@@ -8,6 +8,7 @@ if intidade < 18:
     auth=input('Você possui uma autorização? S/N: ').isupper()
 
     if intidade >= 18 or auth=='S':
-        print('FUNCIONA')
 
-        
+
+
+
