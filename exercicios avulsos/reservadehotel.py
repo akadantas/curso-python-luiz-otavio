@@ -8,5 +8,5 @@ fidelidade= 'N'
 if idade >= 18:
     nt=int(input('Quantas noites você pretende ficar?: '))
     cf=input('Você deseja café da manha? S/N: ')
-
+    fidelidade=input('Você tem cadastro de fidelidade? S/N: ')
 
