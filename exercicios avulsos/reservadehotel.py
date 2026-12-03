@@ -6,8 +6,7 @@ fidelidade= 'N'
 autoriza= 'N'
 valornoite = int(120)
 cafedamanha = int(30)
-subtotal = (nt * valornoite) + (cf * cafedamanha)
-desconto = subtotal * 0.10
+
 
 #continuidade caso seja maior
 if idade < 18:
