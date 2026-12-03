@@ -2,7 +2,7 @@
 
 nome=input('Digite seu nome: ')
 idade=int('Digite sua idade: ')
-
+ingresso=input('Você possui um ingresso?: ')
 
 ingresso= 'N'
 lista_convidados= 'N'
