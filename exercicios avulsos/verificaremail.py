@@ -4,5 +4,6 @@ nome=input('Digite seu nome: ')
 email=input('Digite seu email: ')
 
 
-if '@' in email and '.' in email and :
+if '@' in email and '.' in email and ' ' not in email:
+    print(f'Olá, {nome}.  ')
     print('Seu email é valido')
