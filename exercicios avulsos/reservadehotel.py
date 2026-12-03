@@ -5,7 +5,8 @@ idade=int(input('Digite a sua idade: '))
 fidelidade= 'N'
 autoriza= 'N'
 valornoite = int(120)
-cafedamanha = )(30)
+cafedamanha = int(30)
+
 #continuidade caso seja maior
 if idade < 18:
     print('Você é menor de idade.')
@@ -21,7 +22,8 @@ if idade >= 18 or autoriza == 'S':
     if nt <= 0:
         print('Quantidade invalidas de noites')
 
-    elif
+    else:
+            
     
 
 
