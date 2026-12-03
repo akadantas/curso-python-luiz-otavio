@@ -6,7 +6,7 @@ fidelidade= 'N'
 autoriza= 'N'
 valornoite = int(120)
 cafedamanha = int(30)
-subtotal = valornoite + cafedamanha
+subtotal = (nt * valornoite) + cf
 desconto = 10
 
 #continuidade caso seja maior
