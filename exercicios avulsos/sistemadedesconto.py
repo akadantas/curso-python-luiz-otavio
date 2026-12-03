@@ -8,6 +8,9 @@ ds=(f'''Nome: {nome}
 Valor da compra: {valor}
 Desconto: CONCEDIDO''')
 
+dn=(f'''Nome: {nome}
+Valor da comprar: {valor}
+Desconto''')
 if valor < 200 or cad == 'S':
 
 
