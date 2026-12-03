@@ -3,7 +3,7 @@
 nome=input('Digite o seu nome: ')
 idade=int(input('Digite a sua idade: '))
 fidelidade= 'N'
-autoriza
+autoriza= 'N'
 #continuidade caso seja maior
 
 if idade >= 18:
@@ -16,6 +16,6 @@ if idade >= 18:
 
 if idade < 18 or :
     print('Você é menor de idade.')
-
+    autoriza=input('Você possui autorização? S/N')
 
 
