@@ -9,7 +9,7 @@ print('Acesso: PERMITIDO')'''
 
 if intidade < 18:
     auth=input('Você possui uma autorização? S/N: ').isupper()
-
+    
     if auth=='S' or intidade >= 18:
         print(permitido)
 
