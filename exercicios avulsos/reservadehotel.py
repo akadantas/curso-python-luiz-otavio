@@ -4,6 +4,8 @@ nome=input('Digite o seu nome: ')
 idade=int(input('Digite a sua idade: '))
 fidelidade= 'N'
 autoriza= 'N'
+valornoite = int(120)
+cafedamanha = )(30)
 #continuidade caso seja maior
 if idade < 18:
     print('Você é menor de idade.')
