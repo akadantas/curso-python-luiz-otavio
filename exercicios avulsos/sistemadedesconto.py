@@ -2,7 +2,6 @@
 
 nome=input('Digite seu nome: ')
 nome=float('Digite o valor da sua compra: R$')
-cadastro=input('Você possui cadastro na nossa loja?: ')
 cad= 'N'
 
 if 
