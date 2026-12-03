@@ -3,7 +3,7 @@
 # not true = false
 # not false = true
 
-nome=str('damiao')
+nome=str('JOSÉ')
 
 if not nome == 'damiao':
     print('NAO É DAMIAO')
