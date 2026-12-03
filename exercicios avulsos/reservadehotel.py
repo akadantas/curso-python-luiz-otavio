@@ -46,8 +46,8 @@ print('========= RESULTADO =========')
 print(f'Nome: {nome}')
 print(f'Quantidade de noites: {nt}')
 print(f'Valor das diárias: R${valornoite}')
-print(f'Valor do café da manha: R${cafedamanha}')   
-
+print(f'Valor do café da manha: R${cafedamanha}')
+print(f'Você conseguiu um desconto de ')
 
     
 
