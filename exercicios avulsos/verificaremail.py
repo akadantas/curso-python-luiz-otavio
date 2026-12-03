@@ -3,5 +3,6 @@
 nome=input('Digite seu nome: ')
 email=input('Digite seu email: ')
 
-if email not in ('@', '.'): 
+
+if 
     print('Foi')
