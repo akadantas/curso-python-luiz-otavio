@@ -2,7 +2,7 @@
 
 nome=input('Digite o seu nome: ')
 idade=int(input('Digite a sua idade: '))
-
+fidelidade= 'N'
 #continuidade caso seja maior
 
 if idade >= 18:
