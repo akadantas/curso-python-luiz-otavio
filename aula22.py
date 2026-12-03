@@ -8,7 +8,7 @@ permitido=(f'''==== RESULTADO ====
 Nome: {nome}
 Acesso: PERMITIDO''')
 
-negado:(f'''==== RESULTADO ====
+negado=(f'''==== RESULTADO ====
 Nome: {nome}
 Acesso: NEGADO''')
 
