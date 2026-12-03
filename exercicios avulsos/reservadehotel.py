@@ -22,7 +22,7 @@ if idade >= 18 or autoriza == 'S':
         print('Quantidade invalidas de noites')
 
     else:
-        valortotal= nt * valornoite
+        valor_diarias = nt * valornoite
         if cf == 'S':
             desconto = subtotal * 0.10
             valor_cafe = nt * cafedamanha
