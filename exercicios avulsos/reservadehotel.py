@@ -23,7 +23,9 @@ if idade >= 18 or autoriza == 'S':
         print('Quantidade invalidas de noites')
 
     else:
-        
+        valortotal= nt * valornoite
+        if cf == 'S':
+            
 
 else:
     print('Reserva de quarto negada.')
