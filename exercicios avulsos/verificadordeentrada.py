@@ -6,3 +6,5 @@ idade=int('Digite sua idade: ')
 ingresso= 'N'
 lista_convidados= 'N'
 
+
+
