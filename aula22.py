@@ -3,6 +3,7 @@
 nome=input('Digite o seu nome: ')
 idade=input('Digite sua idade: ')
 intidade=int(idade)
+auth= 'N'
 
 permitido=(f'''==== RESULTADO ====
 Nome: {nome}
