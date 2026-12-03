@@ -3,4 +3,9 @@
 # not true = false
 # not false = true
 
-nome=str('JOSÉ)
+nome=str('JOSÉ')
+
+if nome not == 'Damião':
+    print('NAO É DAMIAO')
+
+
