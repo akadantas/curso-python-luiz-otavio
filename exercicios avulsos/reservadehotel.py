@@ -26,14 +26,15 @@ if idade >= 18 or autoriza == 'S':
         if cf == 'S':
             valor_cafe = nt * cafedamanha
             
-        else:
-            valor_cafe = 0
-
-        subtotal = valor_diarias + valor_cafe
-        desconto = subtotal * 0.10
-
+        
     if nt >= 5 or fidelidade == 'S':
         total = subtotal - desconto
+
+    else:
+            valor_cafe = 0
+
+    subtotal = valor_diarias + valor_cafe
+    desconto = subtotal * 0.10
 
     else:
         print('\n========= RESULTADO =========')
