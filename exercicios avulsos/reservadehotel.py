@@ -25,7 +25,7 @@ if idade >= 18 or autoriza == 'S':
     else:
         valortotal= nt * valornoite
         if cf == 'S':
-            valor = subtotal
+            valor
 
 
 else:
