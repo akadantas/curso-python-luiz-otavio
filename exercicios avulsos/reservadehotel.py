@@ -47,8 +47,9 @@ print(f'Nome: {nome}')
 print(f'Quantidade de noites: {nt}')
 print(f'Valor das diárias: R${valornoite:.2f}')
 print(f'Valor do café da manha: R${cafedamanha.2f}')
-print(f'Subtotal = {subtotal:.2f}')
-print(f'Valor do desconto ')
+print(f'Subtotal: R${subtotal:.2f}')
+print(f'Valor do desconto: R${desconto:.2f}')
+print(f'Total da Hospedagem: R')
 
     
 
