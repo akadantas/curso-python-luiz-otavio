@@ -22,6 +22,12 @@ if idade >= 18 or autoriza == 'S':
     if nt <= 0:
         print('Quantidade inválida de noites')
 
+    elif cf != 'S' and cf != 'N':
+        print('Resposta inválida para café da manhã.')
+
+    elif fidelidade != 'S' and fidelidade != 'N':
+        print('Resposta inválida para fidelidade.')
+
     else:
         # Cálculo das diárias
         valor_diarias = nt * valornoite
