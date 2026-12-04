@@ -11,6 +11,6 @@ desconto10= valor * 0.10
 desconto10p= valor - desconto10
 
 if valor >= 200:
-    desc= desconto10p
+    desc= desconto5p
     print('Você conseguiu um desconto de 5%.')
-    print(f'Valor total com desconto= ')
+    print(f'Valor total com desconto R${desc}')
