@@ -14,3 +14,6 @@ elif ' ' in cupom:
     print('Não deve haver espaços!!!')
 else:
     print('Desconto negado!')
+
+#in e not in procura partes no texto, exemplo: mesmo colocando VIP10promo ai é seria concedido o desconto
+#
