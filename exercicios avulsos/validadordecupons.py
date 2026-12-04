@@ -4,7 +4,7 @@ nome=input('Digite o seu nome: ')
 cupom=input('Digite o seu codigo de cupom: ')
 
 
-if "vip" in cupom "10":
+if "vip" in cupom and '10' in cupom:
     print(5*'=' 'RESULTADO' '='*5)
     print(f'Nome: {nome}')
     print(f'Cupom: {cupom} ')
