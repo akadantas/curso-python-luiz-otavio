@@ -19,5 +19,5 @@ Conversion flags - !r !s !a
 
 variavel = 'JOSÉ'
 print(f'{variavel: >10}.') #10 espaços a frente
-print(f'{variavel:1>10}.') #10 
-print(f'{variavel:^10}.')
+print(f'{variavel:1>10}.') #10 numeros 1 antes de escrever JOSÉ
+print(f'{variavel:^10}.')  #centraliza JOSÉ no meio
