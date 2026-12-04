@@ -21,4 +21,4 @@ variavel = 'JOSÉ'
 print(f'{variavel: >10}.') #10 espaços a frente
 print(f'{variavel:1>10}.') #10 numeros 1 antes de escrever JOSÉ
 print(f'{variavel:^10}.')  #centraliza JOSÉ no meio
-print(f'{10288.3444949:>=+10,.2f}')
+print(f'{10288.3444949:0>=+10,.1f}')
