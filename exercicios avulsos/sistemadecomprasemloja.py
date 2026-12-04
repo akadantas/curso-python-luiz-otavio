@@ -7,7 +7,7 @@ cupom=input('Digite o codigo do seu cupom: ')
 desconto5=valor * 0.30
 desconto5p= valor - desconto5
 
-desconto10
-desconto10
+desconto10=
+desconto10p=
 if valor >= 200:
     desconto
