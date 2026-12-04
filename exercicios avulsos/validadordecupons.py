@@ -8,4 +8,5 @@ cup='vip10' or 'VIP10'
 if cup in cupom:
     print(5*'=' 'RESULTADO' 5*'=')
     print(f'Nome: {nome}')
-    print(f'Cupom: {}')
+    print(f'Cupom: {cupom} ')
+    print('Desconto: 10% concedido'')
