@@ -10,9 +10,9 @@ desconto10p= valor - desconto10
 desconto5= valor * 0.05
 desconto5p= valor - desconto5
 
-if 'VIP' in cupom and '10' and ' ' not in cupom:
+if 'VIP' in cupom and '10' in cupom and ' ' not in cupom:
     desc= desconto10p
-    print('Você conseguiu um desconto de 5%.')
+    print('Você conseguiu um desconto de 10%.')
     print(f'{nome} sua compra custou {valor}.')
     print(f'Valor total com desconto R${desc}')
 
