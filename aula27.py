@@ -11,4 +11,6 @@ de caracteres da str
 variavel = "Olá mundo"
 print(variavel[4:])
 print(variavel[4:7]) #para no 7 ou seja nao digita o 7
-print(len(variavel)) # len diz quantos caracteres tem dentro da variavel ob
+print(len(variavel)) # len diz quantos caracteres tem dentro da variavel obs: espaços tambem sao caracteres
+#indice começa de 0
+#contagem do len começa do 1
