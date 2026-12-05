@@ -10,4 +10,4 @@ de caracteres da str
 
 variavel = "Olá mundo"
 print(variavel[4:])
-print(variavel[4:])
+print(variavel[4:7]) #para no 7 ou seja nao digita o 7
