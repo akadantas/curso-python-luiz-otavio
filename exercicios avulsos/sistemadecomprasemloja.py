@@ -17,17 +17,17 @@ os.system("cls" if os.name == "nt" else "clear")
 if 'VIP' in cupom and '10' in cupom and ' ' not in cupom:
     desc= desconto10p
     print('Você conseguiu um desconto de 10%.')
-    print(f'{nome} sua compra custou R${valor}.')
-    print(f'Valor descontado: R${desconto10}')
-    print(f'Valor total com desconto R${desc}')
+    print(f'{nome} sua compra custou R${valor:.2f}.')
+    print(f'Valor descontado: R${desconto10:.2f}')
+    print(f'Valor total com desconto R${desc:.2f}')
 
 elif valor >= 200:
     desc= desconto5p
     print('Você conseguiu um desconto de 5%.')
-    print(f'{nome} sua compra custou R${valor}.')
-    print(f'Valor descontado: R${desconto5}')
-    print(f'Valor total com desconto R${desc}')
+    print(f'{nome} sua compra custou R${valor:.2f}.')
+    print(f'Valor descontado: R${desconto5:.2f}')
+    print(f'Valor total com desconto R${desc:.2f}')
 
 else:
     print('Seu cupom é invalido ou sua compra não atingiu os requisitos.')
-    print(f'{nome} sua compra custou {valor}.')
+    print(f'{nome:.2f} sua compra custou {valor:.2f}.')
