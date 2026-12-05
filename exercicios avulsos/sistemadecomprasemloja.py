@@ -16,7 +16,7 @@ if 'VIP' in cupom and '10' and ' ' not in cupom:
     print(f'{nome} sua compra custou {valor}.')
     print(f'Valor total com desconto R${desc}')
 
-if valor >= 200:
+elif valor >= 200:
     desc= desconto5p
     print('Você conseguiu um desconto de 5%.')
     print(f'{nome} sua compra custou {valor}.')
