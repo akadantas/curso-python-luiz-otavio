@@ -2,13 +2,13 @@
 
 nome=input('Digite seu nome: ')
 valor=float(input('Digite o valor da sua compra R$: '))
-cupom=input('Digite o codigo do seu cupom:').upper()
-
-desconto5= valor * 0.05
-desconto5p= valor - desconto5
+cupom=input('Digite o codigo do seu cupom: ').upper()
 
 desconto10= valor * 0.10
 desconto10p= valor - desconto10
+
+desconto5= valor * 0.05
+desconto5p= valor - desconto5
 
 if 'VIP' in cupom and '10' and ' ' not in cupom:
     desc= desconto10p
