@@ -14,4 +14,4 @@ if nome and idade:
         print('Seu nome não contem espaços.')
 
     print(f'Seu nome tem {len(nome)} letras.')
-    print(f'A primeira letra do seu nome é {nome}')
+    print(f'A primeira letra do seu nome é {nome[0]}.')
