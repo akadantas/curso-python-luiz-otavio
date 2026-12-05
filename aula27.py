@@ -17,4 +17,5 @@ print(len(variavel)) # len diz quantos caracteres tem dentro da variavel obs: es
 
 print(variavel[0:len(variavel):1])
 print(variavel[0:len(variavel):2])
-print(variavel[0::])
+print(variavel[0::1])
+print(variavel[0:8:1])
