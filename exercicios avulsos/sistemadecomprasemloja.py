@@ -23,5 +23,5 @@ elif 'VIP' in cupom and '10' and ' ' not in cupom:
     print(f'Valor total com desconto R${desc}')
 
 else:
+    print('Seu cupom é invalido ou sua compra não atingiu os requisitos.')
     print('{nome} sua compra custou {valor}.')
-    print('')
