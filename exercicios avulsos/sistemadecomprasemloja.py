@@ -12,6 +12,8 @@ desconto10p= valor - desconto10
 desconto5= valor * 0.05
 desconto5p= valor - desconto5
 
+os.system("cls" if os.name == "nt" else "clear")
+
 if 'VIP' in cupom and '10' in cupom and ' ' not in cupom:
     desc= desconto10p
     print('Você conseguiu um desconto de 10%.')
