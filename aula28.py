@@ -3,4 +3,5 @@
 nome=input('Digite o seu nome: ')
 idade=input(int('Idade: '))
 
-if
+if nome and idade:
+    print(f'Seu nome é ')
