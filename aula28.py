@@ -1,7 +1,7 @@
 #exercicio aula 27
 
 nome=input('Digite o seu nome: ')
-idade=input(int('Idade: '))
+idade=int(input('Idade: '))
 
 if nome and idade:
     print(f'Seu nome é {nome}.')
@@ -13,4 +13,4 @@ if nome and idade:
     else:
         print('Seu nome não contem espaços.')
 
-    print(f'Seu nome tem {[len(variavel)]} letras.')
+    print(f'Seu nome tem {len(nome)} letras.')
