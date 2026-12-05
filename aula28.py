@@ -12,3 +12,4 @@ if nome and idade:
 
     else:
         print('Seu nome não contem espaços.')
+        
