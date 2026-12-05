@@ -30,4 +30,5 @@ elif valor >= 200:
 
 else:
     print('Seu cupom é invalido ou sua compra não atingiu os requisitos.')
-    print(f'{nome:.2f} sua compra custou {valor:.2f}.')
+    print('Valor descontado')
+    print(f'{nome} sua compra custou {valor:.2f}.')
