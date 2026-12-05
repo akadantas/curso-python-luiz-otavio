@@ -7,4 +7,6 @@ if nome and idade:
     print(f'Seu nome é {nome}.')
     print(f'Sua idade é {idade}.')
 
-    if ' ' in nome
+    if ' ' in nome:
+        print('Seu nome contem espaços.')
+        
