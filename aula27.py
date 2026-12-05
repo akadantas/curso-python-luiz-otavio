@@ -15,4 +15,4 @@ print(len(variavel)) # len diz quantos caracteres tem dentro da variavel obs: es
 #indice começa de 0
 #contagem do len começa do 1
 
-print()
+print(variavel[0:len(variavel):1]))
