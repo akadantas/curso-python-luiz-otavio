@@ -1,7 +1,8 @@
 #exercicio aula 27
 
 nome=input('Digite o seu nome: ')
-idade=int(input('Idade: '))
+idade=input('Idade: ')
+id=int(idade)
 
 if nome and idade:
     print(f'Seu nome é {nome}.')
@@ -18,3 +19,4 @@ if nome and idade:
     print(f'A ultima letra do seu nome é "{nome[-1]}".')
 
 else:
+    print('Você deixou campos vazios.')
