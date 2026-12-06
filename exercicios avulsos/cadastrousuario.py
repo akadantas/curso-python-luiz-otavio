@@ -2,5 +2,4 @@
 
 nome=input('Digite o seu nome completo: ')
 nick=input('Crie um nickname: ')
-
-if 
+print(f'Seu nome completo possui {len(nome)}')
