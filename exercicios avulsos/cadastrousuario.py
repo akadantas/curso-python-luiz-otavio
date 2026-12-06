@@ -3,4 +3,6 @@
 nome=input('Digite o seu nome completo: ')
 nick=input('Crie um nickname: ')
 print(f'Seu nome completo possui {len(nome)} letras.')
-print(f'Seu nickname possui {len(nick)}')
+print(f'Seu nickname possui {len(nick)} letras.')
+
+if 
