@@ -6,5 +6,8 @@ print(f'Seu nome completo possui {len(nome)} letras.')
 print(f'Seu nickname possui {len(nick)} letras.')
 
 if {len[nick]} < 5:
-    
+    print('Nickname Reprovado.')
+
+else:
+    print('Nickname Aprovado')
 
