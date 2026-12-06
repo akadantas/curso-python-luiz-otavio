@@ -7,3 +7,4 @@ print(f'Seu nickname possui {len(nick)} letras.')
 
 if {len[nick]} < 5:
     
+
