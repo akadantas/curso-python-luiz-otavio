@@ -17,8 +17,7 @@ LIMPAR_TERMINAL
 
 try:
     float_salario = float(salario_mensal)
-    float_geral = float(aluguel) + float(alimento) + float(contas) 
-    + float(lazer) + float(transporte)
+    float_geral = float(aluguel) + float(alimento) + float(contas) + float(lazer) + float(transporte)
     
     META_ECONOMIA = 0.20
     meta = float_salario * META_ECONOMIA
