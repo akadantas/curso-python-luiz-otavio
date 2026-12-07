@@ -13,7 +13,10 @@ try:
         print(f'O valor de saque não pode ser maior do que o seu saldo!!!')
 
     elif saque <= 0:
-        print('O valor ')
+        print('O valor é inválido!!!')
+
+    else:
+        
 
 except ValueError:
     print('Você precisa digitar um número valido.')
