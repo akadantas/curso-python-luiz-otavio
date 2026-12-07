@@ -2,4 +2,4 @@
 
 nome=input('Digite seu nome: ')
 idade=input('Digite sua idade: ')
-idade_int=idade(i)
+idade_int=int(idade)
