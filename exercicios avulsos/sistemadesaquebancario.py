@@ -16,7 +16,9 @@ try:
         print('O valor é inválido!!!')
 
     else:
-        retirado
+        retirado = saque_float - saldo_float
+
+        print(f'Olá, {nome}, seu saque está  ')
 
 except ValueError:
     print('Você precisa digitar um número valido.')
