@@ -18,8 +18,8 @@ try:
         retirado = saldo_float - saque_float
 
         print(f'Olá, {nome}, seu saque foi efetuado com sucesso.')
-        print(f'R${saque_float} foi sacado da sua conta.')
-        print(f'Seu saldo atual é R${retirado}.')
+        print(f'R${saque_float:.2f} foi sacado da sua conta.')
+        print(f'Seu saldo atual é R${retirado:.2f}.')
 
 except ValueError:
     print('Você precisa digitar um número valido.')
