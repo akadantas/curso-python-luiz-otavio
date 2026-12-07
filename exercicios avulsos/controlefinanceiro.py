@@ -16,5 +16,9 @@ META_ECONOMIA = salario_mensal * 0.20
 totaldespesas = (aluguel + alimento + contas + contas + lazer)
 salariodespesa = salario_mensal - totaldespesas
 
+float_geral = float(salario_mensal )
+
 try:
-    float_geral = float()
+    pass
+except ValueError:
+    pass
