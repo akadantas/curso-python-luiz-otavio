@@ -28,7 +28,7 @@ try:
     salariodespesa = float_salario - totaldespesas
 
     print(totaldespesas)
-    print()
+    print(salariodespesa)
     
 
 
