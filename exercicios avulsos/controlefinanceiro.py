@@ -23,4 +23,4 @@ salariodespesa = float_salario - totaldespesas
 try:
     pass
 except ValueError:
-    pass
+    print('Digite um número válido.')
