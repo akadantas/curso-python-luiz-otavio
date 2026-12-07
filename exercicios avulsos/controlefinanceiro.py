@@ -10,8 +10,8 @@ aluguel = input('Digite o valor do seu aluguel R$')
 alimento = input('Digite o valor que você gasta com alimentos por mês R$')
 contas = input('Digite o valor das suas despesas gerais \
 água, luz, gás e etc em R$')
-transporte = input('Digite o quanto você gasta com sála')
-lazer = input('Digite o valor que você gasta com lazer: ')
+transporte = input('Digite o quanto você gasta com salário R$')
+lazer = input('Digite o valor que você gasta com lazer R$ ')
 
 
 
