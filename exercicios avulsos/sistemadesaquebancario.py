@@ -5,20 +5,17 @@ saldo=input('Digite o seu saldo, R$ ')
 saque=input('Digite o valor do seu saque, R$ ')
 
 try:
-    saldo=input('Digite o seu saldo, R$ ')
-    saque=input('Digite o valor do seu saque, R$ ')
-
     saldo_float=float(saldo)
     saque_float=float(saque)
 
     if saque_float > saldo_float:
         print(f'O valor de saque não pode ser maior do que o seu saldo!!!')
 
-    elif saque <= 0:
+    elif saque_float <= 0:
         print('O valor é inválido!!!')
 
     else:
-        retirado = saque_float - saldo_float
+        retirado = saldo_float - saque_float
 
         print(f'Olá, {nome}, seu saque foi efetuado com sucesso.')
         print(f'R${saque_float} foi sacado da sua conta.')
