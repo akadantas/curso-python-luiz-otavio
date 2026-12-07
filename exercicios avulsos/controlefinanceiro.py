@@ -38,7 +38,9 @@ try:
         print(f'Olá, José')
         print(f'Seu salário restante é {salariorestante}.')
         print(f'A meta desse mês era {meta}.')
-        print(f'Voc')
+        print(f'Você infelizmente não atingiu a meta.')
+
+    elif salariorestante
         
     
 
