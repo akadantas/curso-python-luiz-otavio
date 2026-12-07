@@ -25,7 +25,7 @@ try:
     totaldespesas = float_geral
     salariorestante = float_salario - totaldespesas
 
-    if salariorestante >= meta:
+    if salariorestante :
         print(f'Olá, {nome}')
         print(f'Seu salário restante é {salariorestante:.2f}.')
         print(f'A meta desse mês era {meta:.2f}.')
