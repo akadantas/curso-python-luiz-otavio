@@ -47,6 +47,10 @@ try:
         print(f'Seu orçamento chegou ao limite esse mês.')
 
     else:
+        print(f'Olá, {nome}')
+        print(f'Seu salário restante é {salariorestante}.')
+        print(f'A meta desse mês era {meta}.') 
+        print(f'Seu salário é negativo, você não pode guardar nada.')       
 
 
 
