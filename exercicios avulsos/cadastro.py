@@ -5,6 +5,8 @@ idade=input('Digite sua idade: ')
 idade_int=int(idade)
 
 try:
-    print(f'Seu nome é {nome}')
-except:
-    pass
+    print(f'Seu nome é {nome}.')
+    print(f'Sua idade é {idade}.')
+
+except ValueError:
+    Erro: Voc
