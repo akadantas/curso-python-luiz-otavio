@@ -2,9 +2,9 @@
 
 nome=input('Digite seu nome: ')
 idade=input('Digite sua idade: ')
-idade_int=int(idade)
 
-try:
+
+try (f'{idade_int=int(idade)}'):
     print(f'Seu nome é {nome}.')
     print(f'Sua idade é {idade}.')
 
