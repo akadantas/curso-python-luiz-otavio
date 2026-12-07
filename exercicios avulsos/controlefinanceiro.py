@@ -35,14 +35,13 @@ try:
         print(f'Olá, {nome}')
         print(f'Seu salário restante é {salariorestante:.2f}.')
         print(f'A meta desse mês era {meta:.2f}.')
-        print('META DE 20% ATINGIDA!!!')
+        print(f'Seu salário é negativo, você não pode guardar nada.')
 
     elif salariorestante >= meta:
         print(f'Olá, {nome}')
         print(f'Seu salário restante é {salariorestante:.2f}.')
         print(f'A meta desse mês era {meta:.2f}.') 
-        print(f'Seu salário é negativo, você não pode guardar nada.')
-
+        print('META DE 20% ATINGIDA!!!')
     
     else:
         print(f'Olá, {nome}')
