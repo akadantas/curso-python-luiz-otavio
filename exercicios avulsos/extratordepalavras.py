@@ -2,5 +2,5 @@
     #   0123456789
 frase ="Python é uma linguagem poderosa"
 
-print(frase[0:6:1])
-print(frase[])
+print(frase[0:6:])
+print(frase[13:22:])
