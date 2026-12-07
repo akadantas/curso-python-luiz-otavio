@@ -13,9 +13,7 @@ contas = input('Digite o valor das suas despesas gerais \
 transporte = input('Digite o quanto você gasta com salário R$')
 lazer = input('Digite o valor que você gasta com lazer R$ ')
 
-
 LIMPAR_TERMINAL
-
 
 try:
     float_salario = float(salario_mensal)
@@ -50,12 +48,7 @@ try:
         print(f'Olá, {nome}')
         print(f'Seu salário restante é {salariorestante}.')
         print(f'A meta desse mês era {meta}.') 
-        print(f'Seu salário é negativo, você não pode guardar nada.')       
-
-
-
-
-
+        print(f'Seu salário é negativo, você não pode guardar nada.')
 
 except ValueError:
     print('Digite um número válido.')
