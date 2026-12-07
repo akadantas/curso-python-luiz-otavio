@@ -9,7 +9,8 @@ try:
     saldo_float=float(saldo)
     saque_float=float(saque)
 
-    if saque_float > saldo_float
+    if saque_float > saldo_float:
+        print('')
 
 except ValueError:
     print('Você precisa digitar um número valido.')
