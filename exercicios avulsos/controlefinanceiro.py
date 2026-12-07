@@ -5,3 +5,4 @@ import os
 LIMPAR_TERMINAL = os.system('cls' if os.name == 'nt' else 'clear')
 
 nome = input('Digite o seu nome: ')
+salario_mensal = float(input('Digite seu salário '))
