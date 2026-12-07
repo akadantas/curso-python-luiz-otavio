@@ -41,15 +41,15 @@ try:
     elif salariorestante < meta:
         print(f'Olá, {nome}')
         print(f'Seu salário restante é {salariorestante}.')
-        print(f'A meta desse mês era {meta}.')
-        print(f'Você infelizmente não atingiu a meta.')
+        print(f'A meta desse mês era {meta}.') 
+        print(f'Seu salário é negativo, você não pode guardar nada.')
 
     
     else:
         print(f'Olá, {nome}')
         print(f'Seu salário restante é {salariorestante}.')
-        print(f'A meta desse mês era {meta}.') 
-        print(f'Seu salário é negativo, você não pode guardar nada.')
+        print(f'A meta desse mês era {meta}.')
+        print(f'Você infelizmente não atingiu a meta.')
 
 except ValueError:
     print('Digite um número válido.')
