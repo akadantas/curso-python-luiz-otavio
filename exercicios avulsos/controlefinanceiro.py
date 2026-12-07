@@ -20,7 +20,8 @@ try:
     float_salario = float(salario_mensal)
     float_geral = float(aluguel + alimento +
                     contas + lazer)
-    META_ECONOMIA = float_salario * 0.20
+    meta = float_salario * 0.20
+    META_ECONOMIA
 
     totaldespesas = float_geral
     salariodespesa = float_salario - totaldespesas
