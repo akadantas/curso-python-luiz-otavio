@@ -2,7 +2,7 @@
 
 nome=input('Digite o seu nome: ')
 saldo=input('Digite o seu saldo, R$ ')
-saque=input('Digite o valor do seu saque,  ')
+saque=input('Digite o valor do seu saque, R$ ')
 
 
 try:
@@ -19,7 +19,8 @@ try:
         retirado = saque_float - saldo_float
 
         print(f'Olá, {nome}, seu saque foi efetuado com sucesso.')
-        print(f'{}')
+        print(f'R${saque_float} foi sacado da sua conta.')
+        
 
 except ValueError:
     print('Você precisa digitar um número valido.')
