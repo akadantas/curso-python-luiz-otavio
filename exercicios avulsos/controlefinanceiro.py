@@ -34,7 +34,11 @@ try:
         print(f'A meta desse mês era {meta}.')
         print('META DE 20% ATINGIDA!!!')
 
-    
+    elif salariorestante < meta:
+        print(f'Olá, José')
+        print(f'Seu salário restante é {salariorestante}.')
+        print(f'A meta desse mês era {meta}.')
+        print(f'Voc')
         
     
 
