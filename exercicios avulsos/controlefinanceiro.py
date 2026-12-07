@@ -19,8 +19,8 @@ lazer = input('Digite o valor que você gasta com lazer R$ ')
 
 try:
     float_salario = float(salario_mensal)
-    float_geral = float(aluguel + alimento +
-                    contas + lazer)
+    float_geral = float(aluguel) + float(alimento) + 
+    float(contas) + float(lazer)
     meta = float_salario * 0.20
     META_ECONOMIA = meta - float_salario
 
