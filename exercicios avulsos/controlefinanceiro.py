@@ -26,10 +26,10 @@ try:
     meta = float_salario * META_ECONOMIA
 
     totaldespesas = float_geral
-    salariodespesa = float_salario - totaldespesas
+    salariorestante = float_salario - totaldespesas
 
-    print(totaldespesas)
-    print(salariodespesa)
+    if salariorestante >= meta:
+        print(f'Olá, José')
     
 
 
