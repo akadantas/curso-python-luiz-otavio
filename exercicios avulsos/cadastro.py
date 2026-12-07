@@ -8,5 +8,5 @@ try:
     print(f'Seu nome é {nome}.')
     print(f'Sua idade é {idade}.')
 
-except:
+except ValueError:
     print('Erro: Você digitou um número invalido.')
