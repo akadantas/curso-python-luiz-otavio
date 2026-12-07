@@ -8,4 +8,5 @@ nome = input('Digite o seu nome: ')
 salario_mensal = float(input('Digite seu salário mensal R$'))
 aluguel = float(input('Digite o valor do seu aluguel R$'))
 alimento = float(input('Digite o valor que você gasta com alimentos por mês R$'))
-contas = float(input())
+contas = float(input('Digite o valor das suas despesas gerais '
+água, luz, gás e etc'))
