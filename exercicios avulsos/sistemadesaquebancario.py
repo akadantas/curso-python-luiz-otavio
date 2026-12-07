@@ -1,8 +1,8 @@
 #exercicio sobre sistema de saque bancario com a introduçao de try e except
 
 nome=input('Digite o seu nome: ')
-saldo=input('Digite o seu saldo: ')
-saque=input('Digite o valor do seu saque: ')
+saldo=input('Digite o seu saldo, R$ ')
+saque=input('Digite o valor do seu saque,  ')
 
 
 try:
@@ -19,6 +19,7 @@ try:
         retirado = saque_float - saldo_float
 
         print(f'Olá, {nome}, seu saque foi efetuado com sucesso.')
+        print(f'{}')
 
 except ValueError:
     print('Você precisa digitar um número valido.')
