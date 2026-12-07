@@ -23,8 +23,8 @@ try:
     + float(lazer) + float(transporte)
     
     META_ECONOMIA = 0.20
-    meta = meta - float_salario
-    
+    meta = float_salario * META_ECONOMIA
+
     totaldespesas = float_geral
     salariodespesa = float_salario - totaldespesas
 
