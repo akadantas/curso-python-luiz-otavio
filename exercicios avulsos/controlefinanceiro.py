@@ -2,4 +2,6 @@
 
 import os
 
-LIMPAR
+LIMPAR_TERMINAL = os.system('cls' if os.name == 'nt' else 'clear')
+
+nome = input('Digite o seu nome: ')
