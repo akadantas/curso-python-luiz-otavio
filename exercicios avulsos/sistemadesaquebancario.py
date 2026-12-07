@@ -6,7 +6,7 @@ saque=input('Digite o valor do seu saque: ')
 
 
 try:
-    if 
+    
 
 except ValueError:
     pass
