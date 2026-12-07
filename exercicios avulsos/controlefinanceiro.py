@@ -30,7 +30,8 @@ try:
 
     if salariorestante >= meta:
         print(f'Olá, José')
-        print(f'Seu salário restante é meta atin')
+        print(f'Seu salário restante é {salariorestante}.')
+        print(f'META ATINGIDA DE 20%')
     
 
 
