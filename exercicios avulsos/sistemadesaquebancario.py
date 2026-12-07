@@ -12,4 +12,4 @@ try:
     if 
 
 except ValueError:
-    pass
+    print('Você precisa digitar um número valido.')
