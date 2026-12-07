@@ -9,4 +9,4 @@ try:
     print(f'Sua idade é {idade}.')
 
 except ValueError:
-    Erro: Voc
+    print('Erro: Você digitou um número invalido.')
