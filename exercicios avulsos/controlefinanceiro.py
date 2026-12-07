@@ -2,7 +2,7 @@
 
 import os
 
-LIMPAR_TERMINAL = os.system('cls' if os.name == 'nt' else 'clear')
+os.system('cls' if os.name == 'nt' else 'clear')
 
 nome = input('Digite o seu nome: ')
 salario_mensal = input('Digite seu salário mensal R$')
@@ -13,7 +13,7 @@ contas = input('Digite o valor das suas despesas gerais \
 transporte = input('Digite o quanto você gasta com transporte R$')
 lazer = input('Digite o valor que você gasta com lazer R$ ')
 
-LIMPAR_TERMINAL
+os.system('cls' if os.name == 'nt' else 'clear')
 
 try:
     float_salario = float(salario_mensal)
@@ -51,4 +51,5 @@ try:
         print(f'Você infelizmente não atingiu a meta.')
 
 except ValueError:
+    os.system('cls' if os.name == 'nt' else 'clear')
     print('Digite um número válido.')
