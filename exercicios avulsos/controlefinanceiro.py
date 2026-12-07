@@ -6,4 +6,5 @@ LIMPAR_TERMINAL = os.system('cls' if os.name == 'nt' else 'clear')
 
 nome = input('Digite o seu nome: ')
 salario_mensal = float(input('Digite seu salário mensal R$'))
-aluguel = float(input('Digite o valor do seu aluguel R$'00))
+aluguel = float(input('Digite o valor do seu aluguel R$'))
+alimento = 
