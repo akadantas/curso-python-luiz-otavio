@@ -12,15 +12,23 @@ contas = input('Digite o valor das suas despesas gerais \
 água, luz, gás e etc em R$')
 lazer = input('Digite o valor que você gasta com lazer: ')
 
-float_geral = float(aluguel + alimento +
-                    contas + lazer)
-float_salario = float(salario_mensal)
 
 META_ECONOMIA = float_salario * 0.20
-totaldespesas = float_geral
-salariodespesa = float_salario - totaldespesas
+
 
 try:
-    pass
+    float_geral = float(aluguel + alimento +
+                    contas + lazer)
+    float_salario = float(salario_mensal)
+
+    totaldespesas = float_geral
+    salariodespesa = float_salario - totaldespesas
+
+    
+
+
+
+
+
 except ValueError:
     print('Digite um número válido.')
