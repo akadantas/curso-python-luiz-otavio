@@ -14,10 +14,11 @@ lazer = input('Digite o valor que você gasta com lazer: ')
 
 float_geral = float(aluguel + alimento +
                     contas + lazer)
-float_salario = fl
+float_salario = float(salario_mensal)
+
 META_ECONOMIA = salario_mensal * 0.20
 totaldespesas = float_geral
-salariodespesa = 
+salariodespesa = float_salario - totaldespesas
 
 
 
