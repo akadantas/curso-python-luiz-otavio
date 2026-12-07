@@ -6,7 +6,8 @@ saque=input('Digite o valor do seu saque: ')
 
 
 try:
-    
+    saldo_float=float(saldo)
+    saque
 
 except ValueError:
     pass
