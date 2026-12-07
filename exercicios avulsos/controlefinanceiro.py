@@ -14,7 +14,7 @@ transporte = input('Digite o quanto você gasta com salário R$')
 lazer = input('Digite o valor que você gasta com lazer R$ ')
 
 
-
+LIMPAR_TERMINAL
 
 
 try:
@@ -30,6 +30,7 @@ try:
 
     if salariorestante >= meta:
         print(f'Olá, José')
+        print(f'Seu salário restante é meta atin')
     
 
 
