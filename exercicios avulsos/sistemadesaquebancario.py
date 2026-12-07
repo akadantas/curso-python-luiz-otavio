@@ -4,8 +4,8 @@ nome=input('Digite o seu nome: ')
 saldo=input('Digite o seu saldo: ')
 saque=input('Digite o valor do seu saque: ')
 
-if saldo and saque .is
-try:
-    saldo_float=float(saldo)
+if saldo and saque:
+    try:
+        saldo_float=float(saldo)
     saque_float=float(saque)
 
