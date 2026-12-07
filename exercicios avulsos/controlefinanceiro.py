@@ -40,9 +40,11 @@ try:
         print(f'A meta desse mês era {meta}.')
         print(f'Você infelizmente não atingiu a meta.')
 
-    elif salariorestante
-        
-    
+    elif salariorestante < 0:
+        print(f'Olá, {nome}')
+        print(f'Seu salário restante é {salariorestante}.')
+        print(f'A meta desse mês era {meta}.')
+        print(f'Seu orçamento chegou ao limite esse mês.')  
 
 
 
