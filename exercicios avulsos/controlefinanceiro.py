@@ -17,4 +17,4 @@ totaldespesas = (aluguel + alimento + contas + contas + lazer)
 salariodespesa = salario_mensal - totaldespesas
 
 try:
-    salario_int = int(sala)
+    float_geral = float()
