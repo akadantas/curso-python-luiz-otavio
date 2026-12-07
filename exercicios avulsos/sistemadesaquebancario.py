@@ -16,7 +16,7 @@ try:
         print('O valor é inválido!!!')
 
     else:
-        
+        retirado
 
 except ValueError:
     print('Você precisa digitar um número valido.')
