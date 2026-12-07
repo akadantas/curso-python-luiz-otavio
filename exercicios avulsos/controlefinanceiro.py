@@ -25,17 +25,17 @@ try:
     totaldespesas = float_geral
     salariorestante = float_salario - totaldespesas
 
-    if salariorestante :
-        print(f'Olá, {nome}')
-        print(f'Seu salário restante é {salariorestante:.2f}.')
-        print(f'A meta desse mês era {meta:.2f}.')
-        print('META DE 20% ATINGIDA!!!')
-
-    elif salariorestante == 0:
+    if salariorestante == 0:
         print(f'Olá, {nome}')
         print(f'Seu salário restante é {salariorestante:.2f}.')
         print(f'A meta desse mês era {meta:.2f}.')
         print(f'Seu orçamento chegou ao limite esse mês.')
+
+    elif salariorestante :
+        print(f'Olá, {nome}')
+        print(f'Seu salário restante é {salariorestante:.2f}.')
+        print(f'A meta desse mês era {meta:.2f}.')
+        print('META DE 20% ATINGIDA!!!')
 
     elif salariorestante < 0:
         print(f'Olá, {nome}')
