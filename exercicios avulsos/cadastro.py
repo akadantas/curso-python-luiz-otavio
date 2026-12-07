@@ -3,3 +3,8 @@
 nome=input('Digite seu nome: ')
 idade=input('Digite sua idade: ')
 idade_int=int(idade)
+
+try:
+    print(f'Seu nome é {nome}')
+except:
+    pass
