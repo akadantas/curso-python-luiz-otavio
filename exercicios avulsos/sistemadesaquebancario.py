@@ -18,7 +18,7 @@ try:
     else:
         retirado = saque_float - saldo_float
 
-        print(f'Olá, {nome}, seu saque está  ')
+        print(f'Olá, {nome}, seu saque foi efetuado com sucesso.')
 
 except ValueError:
     print('Você precisa digitar um número valido.')
