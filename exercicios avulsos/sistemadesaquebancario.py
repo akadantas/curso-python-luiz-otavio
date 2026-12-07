@@ -10,7 +10,10 @@ try:
     saque_float=float(saque)
 
     if saque_float > saldo_float:
-        print('')
+        print(f'O valor de saque não pode ser maior do que o seu saldo!!!')
+
+    elif saque <= 0:
+        print('O valor ')
 
 except ValueError:
     print('Você precisa digitar um número valido.')
