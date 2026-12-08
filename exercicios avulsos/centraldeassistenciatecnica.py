@@ -38,11 +38,11 @@ try:
         notebook = 'NOT'
         tablet = 'TAB'
 
-    CEL = float(80)
-    NOT = float(150)
+        CEL = float(80)
+        NOT = float(150)
 
-else:
-    pass
+    else:
+        pass
 
 except ValueError:
-pass
+    pass
