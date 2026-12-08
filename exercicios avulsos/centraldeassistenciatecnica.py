@@ -13,7 +13,7 @@ R: '))
 '2'=='notebook'
 '3'=='tablet'
 
-if dispositivo != 'celular' or dispositivo != 'notebook' or dispositivo != 'tablet':
+if dispositivo != '1' or dispositivo != '2' or dispositivo != '3':
     print('Tá errado.')
     
 else:
