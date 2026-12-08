@@ -3,7 +3,7 @@
 #Cadastro do cliente
 
 nome=input('Digite o nome do seu cliente: ')
-telefone=int(input('Digite o telefone do cliente: '))
+telefone=input('Digite o telefone do cliente: ')
 dispositivo=input('Qual o tipo de aparelho do seu cliente?\n\
 [1] Celular\n[2] Notebook\n[3] Tablet\n \
 R: ')
