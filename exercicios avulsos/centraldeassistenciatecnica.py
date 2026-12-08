@@ -19,3 +19,10 @@ if dispositivo != '1' and dispositivo != '2' and dispositivo != '3':
 else:
     print('foi')
 
+try:
+    if nome(len[3]) < 3:
+        print('r')
+
+except:
+    pass
+
