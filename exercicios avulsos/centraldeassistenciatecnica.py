@@ -20,11 +20,11 @@ try:
     else:
         print('foi')
 
-    if len(nome) <= 3:
+    if len(nome) >= 3:
         print('foi')
     else:
         print('invalido')
-        
+
     if len(telefone) == 11:
             print('foi')
     else:
