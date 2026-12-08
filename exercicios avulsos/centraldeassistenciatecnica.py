@@ -24,7 +24,7 @@ try:
             print('foi')
         else:
             print('invalido')
-        if len(telefone) == 11 and telefone.isdigit():
+        if len(telefone) == 11 and telefone .isdigit():
             print('foi')
         else:
             print('invalido')
