@@ -9,8 +9,8 @@ dispositivo=str(input('Qual o tipo de aparelho do seu cliente?\n\
 R: '))
 
 #variaveis do dispositivo
-'1'=='celular'
-'2'=='notebook'
+'1'='celular'
+'2'='notebook'
 '3'='tablet'
 
 if dispositivo != '1' or dispositivo != '2' or dispositivo != '3':
