@@ -33,9 +33,11 @@ else:
 #idenficaçao e valores de serviço
 
 if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
-    celular == 'CEL'
-    notebook == 'NOT'
-    tablet == 'TAB'
+    celular = 'CEL'
+    notebook = 'NOT'
+    tablet = 'TAB'
+
+    CEL = 
 else:
     pass
 
