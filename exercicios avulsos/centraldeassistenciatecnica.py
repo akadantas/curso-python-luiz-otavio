@@ -13,6 +13,7 @@ celular='1'
 notebook='2'
 tablet='3'
 
+#condicionais de cadastro
 try:
     if dispositivo != '1' and dispositivo != '2' and dispositivo != '3':
         print('Dispositivo inválido!!!')
@@ -22,12 +23,12 @@ try:
     if len(nome) >= 3:
         pass
     else:
-        print('Nome invalido. Digite um nome com no minimo 3 letras.')
+        print('Nome inválido. Digite um nome com no minimo 3 letras.')
 
     if len(telefone) == 11 and telefone .isdigit():
         pass
     else:
-        print('Seu número é inválido')
+        print('Seu número é inválido. Digite um número com pelo menos 11 números.')
 
 except VallueError:
      print('')
