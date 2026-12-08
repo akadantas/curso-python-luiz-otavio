@@ -20,7 +20,7 @@ try:
     else:
         print('foi')
 
-        if nome(len[3]) < 3:
+        if nome(len < 3):
             print('r')
 
 except:
