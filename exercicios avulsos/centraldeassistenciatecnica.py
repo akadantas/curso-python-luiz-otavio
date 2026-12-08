@@ -17,17 +17,17 @@ try:
     if dispositivo != '1' and dispositivo != '2' and dispositivo != '3':
         print('Dispositivo inválido!!!')
     else:
-        True
+        pass
         
     if len(nome) >= 3:
-        True
+        pass
     else:
         print('Nome invalido. Digite um nome com no minimo 3 letras.')
 
     if len(telefone) == 11 and telefone .isdigit():
-        True
+        pass
     else:
-        print('invalido')
+        print('Seu número é inválido')
 
 except VallueError:
      print('')
