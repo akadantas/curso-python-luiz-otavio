@@ -7,3 +7,5 @@ telefone=input('Digite o telefone do cliente: ')
 dispositivo=input('Qual o tipo de aparelho do seu cliente?\n\
 [1] Celular\n[2] Notebook\n[3] Tablet\n \
 R: ')
+
+1=
