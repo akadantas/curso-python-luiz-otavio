@@ -32,12 +32,16 @@ else:
 
 #idenficaçao e valores de serviço
 
-if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
+try:  
+    if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
     celular = 'CEL'
     notebook = 'NOT'
     tablet = 'TAB'
 
-    CEL = 
+    CEL = float(80)
+
 else:
     pass
 
+except ValueError:
+pass
