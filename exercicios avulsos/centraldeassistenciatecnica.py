@@ -15,11 +15,10 @@ tablet='3'
 
 try:
     if dispositivo != '1' and dispositivo != '2' and dispositivo != '3':
-        True
-    
-    else:
-        print('foi')
+        print('Dispositivo inválido!!!')
 
+    else:
+        True
     if len(nome) >= 3:
         True
     else:
