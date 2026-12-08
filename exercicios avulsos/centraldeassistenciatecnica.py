@@ -9,11 +9,11 @@ dispositivo=input('Qual o tipo de aparelho do seu cliente?\n\
 R: ')
 
 #variaveis do dispositivo
-'celular'=1
-'notebook'=2
-'tablet'=3
+celular=1
+notebook=2
+tablet=3
 
-if dispositivo !=  and dispositivo != '2' and dispositivo != '3':
+if dispositivo != 1 and dispositivo != 2 and dispositivo != 3:
     print('Tá errado.')
     
 else:
