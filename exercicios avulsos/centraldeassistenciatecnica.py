@@ -21,7 +21,9 @@ try:
         print('foi')
 
         if len(nome) < 3:
-            print('r')
+            pass
+
+        
 
 except:
     pass
