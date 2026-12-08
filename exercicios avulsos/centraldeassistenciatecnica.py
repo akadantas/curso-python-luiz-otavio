@@ -40,7 +40,7 @@ try:
 
         CEL = float(80)
         NOT = float(150)
-
+        TAB = float()
     else:
         pass
 
