@@ -8,7 +8,8 @@ dispositivo=input('Qual o tipo de aparelho do seu cliente?\n\
 [1] Celular\n[2] Notebook\n[3] Tablet\n \
 R: ')
 
-if dispotivo 
+if dispotivo != 1 or dispositivo != 2
+    print('Tá errado.')
     1='celular'
     2='notebook'
     3='tablet'
