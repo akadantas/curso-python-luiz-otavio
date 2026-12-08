@@ -4,4 +4,4 @@
 
 nome=input('Digite o nome do seu cliente: ')
 telefone=input('Digite o telefone do cliente: ')
-dispositivo=input('')
+dispositivo=input('Qual o tipo de aparelho do seu cliente?\n')
