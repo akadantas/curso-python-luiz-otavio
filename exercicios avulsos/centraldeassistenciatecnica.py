@@ -23,7 +23,7 @@ try:
     if len(nome) >= 3:
         True
     else:
-        print('invalido')
+        print('Nome invalido')
 
     if len(telefone) == 11 and telefone .isdigit():
             print('foi')
