@@ -21,8 +21,9 @@ try:
         print('foi')
 
         if len(nome) < 3:
-            pass
-        if len(telefone
+            print('foi')
+        if len(telefone == 11) and telefone.isdigit():
+            
 
 except:
     pass
