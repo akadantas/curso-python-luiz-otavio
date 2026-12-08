@@ -32,7 +32,7 @@ else:
 
 #idenficaçao e valores de serviço
 
-if dispositivo or
+if dispositivo == '1' or dispositivo == '2' or 
 
 else:
      pass
