@@ -12,14 +12,13 @@ R: ')
 celular='1'
 notebook='2'
 tablet='3'
-
-if dispositivo != '1' and dispositivo != '2' and dispositivo != '3':
+try
+    if dispositivo != '1' and dispositivo != '2' and dispositivo != '3':
     print('Tá errado.')
     
-else:
+    else:
     print('foi')
-
-try:
+    
     if nome(len[3]) < 3:
         print('r')
 
