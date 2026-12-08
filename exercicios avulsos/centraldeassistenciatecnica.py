@@ -32,7 +32,7 @@ else:
 
 #idenficaçao e valores de serviço
 
-
+if dispositivo or
 
 else:
      pass
