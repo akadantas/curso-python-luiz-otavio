@@ -15,7 +15,7 @@ tablet='3'
 
 try:
     if dispositivo != '1' and dispositivo != '2' and dispositivo != '3':
-        print('Tá errado.')
+        True
     
     else:
         print('foi')
@@ -23,7 +23,7 @@ try:
     if len(nome) >= 3:
         True
     else:
-        print('Nome invalido')
+        print('Nome invalido. Digite um nome com no minimo 3 letras.')
 
     if len(telefone) == 11 and telefone .isdigit():
             print('foi')
