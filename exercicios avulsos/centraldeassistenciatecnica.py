@@ -1,21 +1,2 @@
-#exercicio sobre um programa de assistencia tecnica
 
-#Cadastro do cliente
-
-nome=input('Digite o nome do seu cliente: ')
-telefone=input('Digite o telefone do cliente: ')
-dispositivo=input('Qual o tipo de aparelho do seu cliente?\n\
-[1] Celular\n[2] Notebook\n[3] Tablet\n \
-R: ')
-
-#variaveis do dispositivo
-celular='1'
-notebook='2'
-tablet='3'
-
-if dispositivo != '1' and dispositivo != '2' and dispositivo != '3':
-    print('Tá errado.')
-    
-else:
-    print('foi')
 
