@@ -30,5 +30,7 @@ if len(telefone) == 11 and telefone .isdigit():
 else:
     print('Seu número é inválido. Digite um número com pelo menos 11 números.')
 
-#idenficaçao e valores d
+#idenficaçao e valores de serviço
+
+
 
