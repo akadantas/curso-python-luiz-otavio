@@ -31,5 +31,5 @@ try:
         print('Seu número é inválido. Digite um número com pelo menos 11 números.')
 
 except VallueError:
-     print('')
+     print('ERRO, ')
 
