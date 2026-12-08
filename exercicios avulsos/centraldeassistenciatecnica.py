@@ -21,7 +21,7 @@ try:
         print('foi')
 
     if len(nome) >= 3:
-        print('foi')
+        True
     else:
         print('invalido')
 
@@ -30,6 +30,6 @@ try:
     else:
         print('invalido')
 
-except:
-    pass
+except VallueError:
+     print('')
 
