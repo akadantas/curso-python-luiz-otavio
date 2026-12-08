@@ -13,9 +13,9 @@ R: ')
 2='notebook'
 3='tablet'
 
-if dispositivo != 1 or dispositivo != 2 or dispositivo != 3:
+if dispositivo != c or dispositivo != n or dispositivo != t:
     print('Tá errado.')
     
 else:
-    print()
+    print(True)
 
