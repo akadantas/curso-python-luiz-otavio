@@ -30,6 +30,3 @@ try:
     else:
         print('Seu número é inválido. Digite um número com pelo menos 11 números.')
 
-except ValueError:
-     print('ERRO, digite um valor númerico válido.')
-
