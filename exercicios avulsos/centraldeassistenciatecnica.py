@@ -17,5 +17,5 @@ if dispositivo != 'celular' or dispositivo != 'notebook' or dispositivo != 'tabl
     print('Tá errado.')
     
 else:
-    print(True)
+    print('foi')
 
