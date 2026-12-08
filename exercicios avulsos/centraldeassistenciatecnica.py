@@ -22,8 +22,7 @@ try:
 
         if len(nome) < 3:
             pass
-
-        
+        if len(telefone
 
 except:
     pass
