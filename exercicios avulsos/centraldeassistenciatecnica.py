@@ -25,7 +25,7 @@ try:
         print('Nome invalido. Digite um nome com no minimo 3 letras.')
 
     if len(telefone) == 11 and telefone .isdigit():
-            print('foi')
+        True
     else:
         print('invalido')
 
