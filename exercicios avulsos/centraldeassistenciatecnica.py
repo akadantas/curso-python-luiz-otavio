@@ -20,7 +20,7 @@ try:
     else:
         print('foi')
 
-    if len(nome) >= 3:
+    if len(nome) >= 3 and telefone .isdigit():
         print('foi')
     else:
         print('invalido')
