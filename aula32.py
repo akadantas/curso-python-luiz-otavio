@@ -17,10 +17,11 @@ try:
     hora_int = int(hora)
     if hora_int >= 0 or hora_int <= 11:
         print('Bom Dia!')
-
     elif hora_int >= 12 or hora_int <= 17:
         print('Boa Tarde!')
-
-    elif hora_int >= 16
+    elif hora_int >= 18 or hora_int <= 23:
+        print('Boa Noite')
+    else:
+        print('Hora inválida!')
 except ValueError:
     pass
