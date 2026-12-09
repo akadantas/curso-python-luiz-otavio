@@ -88,7 +88,7 @@ TAXA_CARTAO = 0.03
 if garantia == 'S':
     valor_mao_de_obra = 0
 
-elif urgente == 'S':
+if urgente == 'S':
     adicional_urgencia = valor_mao_de_obra * TAXA_URGENCIA
     mao_de_obra = valor_mao_de_obra + adicional_urgencia
 
