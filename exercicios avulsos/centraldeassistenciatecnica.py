@@ -89,10 +89,12 @@ if garantia == 'S':
     valor_mao_de_obra = 0
 
     mao_de_obra = valor_mao_de_obra
-    
+
 if urgente == 'S':
     adicional_urgencia = valor_mao_de_obra * TAXA_URGENCIA
     mao_de_obra = valor_mao_de_obra + adicional_urgencia
+
+valor_total = mao_de_obra + valor_peças
 
 if valor_total >= 300 or fidelizado == 'S':
     valor_desconto = valor_total (TAXA_DESCONTO / 100)
