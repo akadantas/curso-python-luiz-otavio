@@ -3,4 +3,7 @@
 missao_concluida = False
 recompensa = None
 
-conc = input('Você concluiu a missão? S/N')
+conc = input('Você concluiu a missão? S/N').upper()
+if conc == 'S':
+    missao_concluida = True
+    
