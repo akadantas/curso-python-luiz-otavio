@@ -58,7 +58,7 @@ DIGITOS_ORDEM = 4
 
 ordem=input('Digite o número da ordem de serviço (4 números): ')
 
-if len(ordem) != DIGITOS ORDEM or not ordem.isdigit():
+if len(ordem) != DIGITOS_ORDEM or not ordem.isdigit():
     print('Sua ordem de serviço é invalida!')
 
 else:
