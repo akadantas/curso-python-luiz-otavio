@@ -75,8 +75,12 @@ try:
     peças=input('Quantas peças serão utilizadas?: ')
     valor_peças=float(input('Qual o valor total das peças?: '))
 
-except:
-    print(f'ERRO: você digitou algo invalido.')
+except ValueError:
+    print(f'ERRO: você digitou um número inválido.')
+
+#financeiro
+
+
 
 
 
