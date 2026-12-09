@@ -50,7 +50,7 @@ if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
 else:
     print('Você digitou um valor inválido.')
 
-#ordem de serviço
+#ordem de serviço e oculto do telefone
 
 ANO = '2026'
 SEPARADOR = '-'
@@ -66,5 +66,7 @@ else:
 
 telefone_oculto = telefone[:2] + '*****' + telefone[-4:]
 
+#informaçoes do atendimento
 
+garantia=input('')
 
