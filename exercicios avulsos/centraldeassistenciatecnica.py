@@ -50,3 +50,5 @@ if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
 else:
     print('Você digitou um valor inválido.')
 
+#ordem de serviço
+
