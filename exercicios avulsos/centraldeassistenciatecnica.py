@@ -63,5 +63,5 @@ if len(ordem) != DIGITOS_ORDEM or not ordem.isdigit():
 
 else:
     ordem_serviço = codigo + SEPARADOR + ANO + SEPARADOR + ordem
-    print(f'O número da ordem é {ordem_serviço}.')
+
 
