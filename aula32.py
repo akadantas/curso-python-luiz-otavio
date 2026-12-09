@@ -28,4 +28,6 @@ except ValueError:
 
 #ex3
 
-nome = 
+nome = input('Digite seu nome: ')
+
+if len
