@@ -25,3 +25,7 @@ try:
         print('Hora inválida!')
 except ValueError:
     print('Digite um número valido.')
+
+#ex3
+
+nome = 
