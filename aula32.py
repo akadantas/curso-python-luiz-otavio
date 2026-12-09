@@ -18,6 +18,6 @@ try:
     if hora_int >= 0 or hora_int <= 11:
         print('Bom Dia!')
 
-    elif hora_int >=
+    elif hora_int >= 12 or hora_int <= 17
 except ValueError:
     pass
