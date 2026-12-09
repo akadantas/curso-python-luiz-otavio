@@ -8,3 +8,6 @@ if conc is 'S':
     missao_concluida = True
     recompensa = input('Digite o nome da recompensa: ')
 
+elif conc is not 'S':
+    missao_concluida = False
+    recompensa
