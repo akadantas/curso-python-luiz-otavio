@@ -62,4 +62,4 @@ if len(ordem) != 4 or not ordem.isdigit():
     print('Sua ordem de serviço é invalida!')
 
 else:
-    
+    pass
