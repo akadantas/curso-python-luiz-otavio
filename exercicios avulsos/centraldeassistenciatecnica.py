@@ -83,6 +83,8 @@ except ValueError:
 valor_mao_de_obra = valor
 TAXA_DESCONTO = 0.10
 TAXA_URGENCIA = 0.15
+TAXA_CARTAO = 0.03
+
 
 if garantia == 'S':
     valor_mao_de_obra = '0'
