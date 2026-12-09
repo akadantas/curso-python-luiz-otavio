@@ -52,3 +52,6 @@ else:
 
 #ordem de serviço
 
+ANO = '2026'
+SEPARADOR = '-'
+DIG
