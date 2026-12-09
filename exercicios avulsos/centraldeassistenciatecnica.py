@@ -86,7 +86,7 @@ TAXA_URGENCIA = 0.15
 TAXA_CARTAO = 0.03
 
 if garantia == 'S':
-    valor_mao_de_obra = '0'
+    valor_mao_de_obra = 0
     valor_total = valor_mao_de_obra + valor_peças
 
 elif valor_total >= 300 or fidelizado == 'S':
@@ -95,7 +95,7 @@ elif valor_total >= 300 or fidelizado == 'S':
 
 elif urgente == 'S':
     adicional_urgencia = valor_mao_de_obra * TAXA_URGENCIA
-    mao_de_obra
+    mao_de_obra = valor_mao_de_obra + adicional_urgencia
 
 
 
