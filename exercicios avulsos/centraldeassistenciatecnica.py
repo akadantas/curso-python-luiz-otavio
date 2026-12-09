@@ -34,14 +34,15 @@ else:
 
 
 if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
-    disp=dispositivo
-    celular = 'CEL'
-    notebook = 'NOT'
-    tablet = 'TAB'
+    disp = dispositivo
+    
+    codigo = 'CEL'
+    codigo = 'NOT'
+    codigo = 'TAB'
 
-    CEL = float(80)
-    NOT = float(150)
-    TAB = float(110)
+    CEL_VALOR = float(80)
+    NOT_VALOR = float(150)
+    TAB_VALOR = float(110)
 
 else:
     pass
