@@ -28,8 +28,9 @@ except ValueError:
 
 #ex3
 
-
+nome = input('Digite seu nome: ')
 
 if len(nome) > 6:
     print(f'{nome} seu nome é muito grande!!!')
-elif 
+elif len(nome) == 5 and len(nome) == 6:
+    print()
