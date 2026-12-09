@@ -46,4 +46,4 @@ try:
         pass
 
 except ValueError:
-    print('N')
+    print('Não foi possivel completar a ação.')
