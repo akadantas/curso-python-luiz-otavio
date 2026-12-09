@@ -47,8 +47,6 @@ if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
         codigo = 'TAB'
         valor = float(110)
 
-    print(f'O valor foi {codigo} e o preço é {valor}.')
-    
 else:
     print('Você digitou um valor inválido.')
 
