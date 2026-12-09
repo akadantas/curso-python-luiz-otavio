@@ -58,4 +58,4 @@ DIGITOS_ORDEM = 4
 
 ordem=input('Digite o número da ordem de serviço (4 números): ')
 
-if len(ordem) < 4 
+if len(ordem) != 4 and nome .isdigit():
