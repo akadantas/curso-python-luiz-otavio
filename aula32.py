@@ -3,7 +3,7 @@
 num = input('Digite um número e eu te digo se é par ou impar: ')
 try:
     num_int = int(num)
-    if num_int % 1:
+    if num_int % 2:
         print('Seu numero é par.')
     else:
         print('Seu número é impar.')
