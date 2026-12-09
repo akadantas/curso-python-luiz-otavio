@@ -41,9 +41,9 @@ try:
         CEL = float(80)
         NOT = float(150)
         TAB = float(110)
-        
+
     else:
         pass
 
 except ValueError:
-    pass
+    print('N')
