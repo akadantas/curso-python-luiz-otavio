@@ -32,7 +32,6 @@ else:
 
 #idenficaçao e valores de serviço
 
-
 if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
     disp = dispositivo
 
@@ -41,13 +40,13 @@ if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
         CEL_VALOR = float(80)
 
     elif disp == '2':
-        codigo == 'NOT'
+        codigo = 'NOT'
         NOT_VALOR = float(150)
 
     else:
-        codigo == 'TAB'
+        codigo = 'TAB'
         TAB_VALOR = float(110)
 
 else:
-    print('Você digitou')
+    print('Você digitou um valor inválido.')
 
