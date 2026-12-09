@@ -90,6 +90,9 @@ if garantia == 'S':
     valor_mao_de_obra = '0'
     valor_total = valor_mao_de_obra + valor_peças
 
+elif valor_total >= 300:
+    
+
 elif urgente == 'S':
 
 
