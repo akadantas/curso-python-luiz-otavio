@@ -4,8 +4,8 @@ None = Não valor
 is e is not = é ou não é (tipo, valor, identidade)
 id = Identidade
 """
-condicao = None
-passou_no_if = True
+condicao = True
+passou_no_if = None
 if condicao:
     passou_no_if = True
     print('Faça algo')
