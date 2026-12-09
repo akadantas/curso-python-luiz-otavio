@@ -44,12 +44,10 @@ if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
         codigo == 'NOT'
         NOT_VALOR = float(150)
 
-    codigo
-
-    
-    
-    TAB_VALOR = float(110)
+    else:
+        codigo == 'TAB'
+        TAB_VALOR = float(110)
 
 else:
-    pass
+    print('Você digitou')
 
