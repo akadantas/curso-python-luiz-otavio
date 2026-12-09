@@ -91,7 +91,7 @@ if garantia == 'S':
     valor_total = valor_mao_de_obra + valor_peças
 
 elif valor_total >= 300 or fidelizado == 'S':
-    
+    valor_desconto = valor_total ()
 
 
 elif urgente == 'S':
