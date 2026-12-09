@@ -64,4 +64,5 @@ if len(ordem) != DIGITOS_ORDEM or not ordem.isdigit():
 else:
     ordem_serviço = codigo + SEPARADOR + ANO + SEPARADOR + ordem
 
+telefone_oculto = telefone[1::]
 
