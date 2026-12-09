@@ -88,7 +88,7 @@ TAXA_CARTAO = 0.03
 
 if garantia == 'S':
     valor_mao_de_obra = '0'
-
+    valor_total = valor
 elif urgente == 'S':
 
 
