@@ -80,13 +80,15 @@ except ValueError:
 
 #financeiro
 
-valor_mao_de_obra=valor
+valor_mao_de_obra = valor
+TAXA_DESCONTO = 0.10
+TAXA_URGENCIA = 0.15
 
 if garantia == 'S':
     valor_mao_de_obra = '0'
 
 elif urgente == 'S':
-    
+
 
 
 
