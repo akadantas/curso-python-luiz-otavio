@@ -80,7 +80,7 @@ except ValueError:
 
 #financeiro
 
-
+valor_mao_de_obra=valor
 
 
 
