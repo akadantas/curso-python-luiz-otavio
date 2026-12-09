@@ -33,4 +33,6 @@ nome = input('Digite seu nome: ')
 if len(nome) > 6:
     print(f'{nome}, seu nome é muito grande!!!')
 elif len(nome) == 5 and len(nome) == 6:
-    print(f'{nome}, seu nome')
+    print(f'{nome}, seu nome é normal.')
+else:
+    print(f'{nome}, seu nome é pequeno.')
