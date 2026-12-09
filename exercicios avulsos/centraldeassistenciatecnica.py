@@ -82,7 +82,9 @@ except ValueError:
 
 valor_mao_de_obra=valor
 
-if garantia
+if garantia == 'S':
+    valor_mao_de_obra = '0'
+    
 
 
 
