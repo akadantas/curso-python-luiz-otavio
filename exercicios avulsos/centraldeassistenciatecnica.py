@@ -34,6 +34,7 @@ else:
 
 
 if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
+    disp=
     celular = 'CEL'
     notebook = 'NOT'
     tablet = 'TAB'
