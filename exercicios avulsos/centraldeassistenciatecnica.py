@@ -68,9 +68,12 @@ telefone_oculto = telefone[:2] + '*****' + telefone[-4:]
 
 #informaçoes do atendimento
 
-garantia=input('O aparelho está na garantia? S/N: ')
-urgente=input('O atendimento é com urgencia? S/N: ')
-fidelizado=input('O client é fidelizado? S/N: ')
-peças=input('Quantas peças serão utilizadas?: ')
-valor_peças=input('Qual o valor total das peças?: ')
+try:
+    garantia=input('O aparelho está na garantia? S/N: ')
+    urgente=input('O atendimento é com urgencia? S/N: ')
+    fidelizado=input('O client é fidelizado? S/N: ')
+    peças=input('Quantas peças serão utilizadas?: ')
+    valor_peças=input('Qual o valor total das peças?: ')
+
+    
 
