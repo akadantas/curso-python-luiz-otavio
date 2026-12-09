@@ -68,5 +68,6 @@ telefone_oculto = telefone[:2] + '*****' + telefone[-4:]
 
 #informaçoes do atendimento
 
-garantia=input('')
+garantia=input('O aparelho está na garantia? S/N: ')
+urgente=input('O')
 
