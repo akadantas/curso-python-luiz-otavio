@@ -3,4 +3,4 @@
 missao_concluida = False
 recompensa = None
 
-conc = input('Você concluiu')
+conc = input('Você concluiu a missão? S/N')
