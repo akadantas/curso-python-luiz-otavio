@@ -1,7 +1,9 @@
 #exercicio aula 55
 
+num = input('Digite um número e eu te digo se é par ou impar: ')
 try:
-    num=int(input('Digite um número e eu te digo se é par ou impar: '))
+    num_int = int(num)
+    
 
 except ValueError:
-    print('Voc')
+    print('Você não digitou um número inteiro.')
