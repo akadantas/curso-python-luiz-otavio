@@ -62,5 +62,7 @@ if len(ordem) != DIGITOS_ORDEM or not ordem.isdigit():
     print('Sua ordem de serviço é invalida!')
 
 else:
-    ordem_serviço = ANO + SEPARADOR 
+    ordem_serviço = codigo + SEPARADOR + ANO + SEPARADOR + ordem
+
+    
 
