@@ -88,15 +88,15 @@ TAXA_CARTAO = 0.03
 if garantia == 'S':
     valor_mao_de_obra = 0
 
-
+elif urgente == 'S':
+    adicional_urgencia = valor_mao_de_obra * TAXA_URGENCIA
+    mao_de_obra = valor_mao_de_obra + adicional_urgencia
 
 if valor_total >= 300 or fidelizado == 'S':
     valor_desconto = valor_total (TAXA_DESCONTO / 100)
     valor_final = valor_total - valor_desconto
 
-elif urgente == 'S':
-    adicional_urgencia = valor_mao_de_obra * TAXA_URGENCIA
-    mao_de_obra = valor_mao_de_obra + adicional_urgencia
+
 
 
 
