@@ -92,7 +92,7 @@ if garantia == 'S':
 
 elif valor_total >= 300 or fidelizado == 'S':
     valor_desconto = valor_total (TAXA_DESCONTO / 100)
-    
+    valor_final = valor_total - valor_desconto
 
 
 elif urgente == 'S':
