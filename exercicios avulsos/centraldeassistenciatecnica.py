@@ -94,8 +94,8 @@ elif valor_total >= 300 or fidelizado == 'S':
     valor_final = valor_total - valor_desconto
 
 elif urgente == 'S':
-
-    
+    adicional_urgencia = valor_mao_de_obra * TAXA_URGENCIA
+    mao_de_obra
 
 
 
