@@ -1,5 +1,5 @@
 #exercicio aula 55
-
+#ex1
 num = input('Digite um número e eu te digo se é par ou impar: ')
 try:
     num_int = int(num)
@@ -9,3 +9,6 @@ try:
         print('Seu número é par.')
 except ValueError:
     print('Você não digitou um número inteiro.')
+
+#ex2
+
