@@ -14,4 +14,7 @@ except ValueError:
 
 hora = input('Digite a hora atual: ')
 try:
-    if 
+    hora_int = int(hora)
+    if hora_int >=0
+except ValueError:
+    pass
