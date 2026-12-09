@@ -31,6 +31,6 @@ except ValueError:
 nome = input('Digite seu nome: ')
 
 if len(nome) > 6:
-    print(f'{nome} seu nome é muito grande!!!')
+    print(f'{nome}, seu nome é muito grande!!!')
 elif len(nome) == 5 and len(nome) == 6:
-    print()
+    print(f'{nome}, seu nome')
