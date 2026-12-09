@@ -69,9 +69,9 @@ telefone_oculto = telefone[:2] + '*****' + telefone[-4:]
 #informaçoes do atendimento
 
 try:
-    garantia=input('O aparelho está na garantia? S/N: ')
-    urgente=input('O atendimento é com urgencia? S/N: ')
-    fidelizado=input('O client é fidelizado? S/N: ')
+    garantia=input('O aparelho está na garantia? S/N: ').upper()
+    urgente=input('O atendimento é com urgencia? S/N: ').upper()
+    fidelizado=input('O client é fidelizado? S/N: ').upper()
     peças=input('Quantas peças serão utilizadas?: ')
     valor_peças=float(input('Qual o valor total das peças?: '))
 
@@ -81,6 +81,8 @@ except ValueError:
 #financeiro
 
 valor_mao_de_obra=valor
+
+if garantia
 
 
 
