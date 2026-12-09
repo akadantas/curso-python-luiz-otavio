@@ -35,12 +35,16 @@ else:
 
 if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
     disp = dispositivo
-    
-    codigo = 'CEL'
-    codigo = 'NOT'
+
+    if disp == '1':
+        
+        codigo = 'CEL'
+        CEL_VALOR = float(80)
+    elif disp == '2':
+        codigo = 'NOT'
     codigo = 'TAB'
 
-    CEL_VALOR = float(80)
+    
     NOT_VALOR = float(150)
     TAB_VALOR = float(110)
 
