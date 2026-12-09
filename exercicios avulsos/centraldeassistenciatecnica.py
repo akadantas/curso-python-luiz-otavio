@@ -32,18 +32,16 @@ else:
 
 #idenficaçao e valores de serviço
 
-try:  
-    if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
-        celular = 'CEL'
-        notebook = 'NOT'
-        tablet = 'TAB'
 
-        CEL = float(80)
-        NOT = float(150)
-        TAB = float(110)
+if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
+    celular = 'CEL'
+    notebook = 'NOT'
+    tablet = 'TAB'
 
-    else:
-        pass
+    CEL = float(80)
+    NOT = float(150)
+    TAB = float(110)
 
-except ValueError:
-    print('Não foi possivel completar a ação.')
+else:
+    pass
+
