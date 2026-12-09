@@ -7,7 +7,7 @@ id = Identidade
 condicao = True
 passou_no_if = None
 if condicao:
-    passou_no_if = True
+    passou_no_if = None
     print('Faça algo')
 else:
     print('Não faça algo')
