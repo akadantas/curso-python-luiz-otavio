@@ -12,3 +12,6 @@ except ValueError:
 
 #ex2
 
+hora = input('Digite a hora atual: ')
+try:
+    
