@@ -37,15 +37,15 @@ if dispositivo == '1' or dispositivo == '2' or dispositivo == '3':
 
     if disp == '1':
         codigo = 'CEL'
-        CEL_VALOR = float(80)
+        valor = float(80)
 
     elif disp == '2':
         codigo = 'NOT'
-        NOT_VALOR = float(150)
+        valor = float(150)
 
     else:
         codigo = 'TAB'
-        TAB_VALOR = float(110)
+        valor = float(110)
 
 else:
     print('Você digitou um valor inválido.')
