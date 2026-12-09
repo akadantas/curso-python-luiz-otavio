@@ -14,4 +14,4 @@ except ValueError:
 
 hora = input('Digite a hora atual: ')
 try:
-    
+    if 
