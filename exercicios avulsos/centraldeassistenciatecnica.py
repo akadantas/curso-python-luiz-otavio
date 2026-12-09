@@ -54,4 +54,6 @@ else:
 
 ANO = '2026'
 SEPARADOR = '-'
-DIG
+DIGITOS_ORDEM = 4
+
+ordem=input('Digite o número da ordem de serviço (4 n)')
