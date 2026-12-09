@@ -24,4 +24,4 @@ try:
     else:
         print('Hora inválida!')
 except ValueError:
-    pass
+    print('Digite um número valido.')
