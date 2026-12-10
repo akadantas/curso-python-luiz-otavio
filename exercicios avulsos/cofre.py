@@ -1,3 +1,4 @@
+#exercicio cofre
 
 condicao = True
 
@@ -10,5 +11,6 @@ while True:
         break
 
     else:
+        print('Senha incorreta.')
 
 print('Senha correta')
