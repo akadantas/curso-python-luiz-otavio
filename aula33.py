@@ -6,5 +6,8 @@
 
 linguagem = input('Digite o nome de uma linguagem: ').upper()
 
-try:
-    if linguagem == 'PYTHON':
+if linguagem == 'PYTHON':
+    print('Linguagem reconhecida.')
+
+else:
+    print()
