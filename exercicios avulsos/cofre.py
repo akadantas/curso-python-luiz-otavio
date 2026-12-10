@@ -13,8 +13,8 @@ while True:
         print('Senha incorreta.')
         tentativas -= 1
         print(f'Ainda restam {tentativas} tentativas.')
+
         if tentativas <= 0:
-            
             break
 
 print('Limite de tentativas atingido.')
