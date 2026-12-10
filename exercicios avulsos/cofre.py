@@ -1,3 +1,6 @@
 
-senha = "1234"
 
+
+while True:
+    senha = '1234'
+    s=
