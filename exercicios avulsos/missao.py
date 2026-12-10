@@ -8,10 +8,6 @@ if conc == 'S':
     missao_concluida = True
     recompensa = input('Digite o nome da recompensa: ')
 
-else:
-    missao_concluida = False
-    recompensa = None
-
 if recompensa is not None:
     print(f'A recompensa: {recompensa}')
 
