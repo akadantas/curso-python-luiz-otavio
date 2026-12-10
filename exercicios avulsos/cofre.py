@@ -1,6 +1,6 @@
 #exercicio cofre
 senha = '1234'
-tentativas = 3
+tentativas = 0
 while True:
 
     s = input('Digite a senha do cofre: ')
@@ -10,6 +10,10 @@ while True:
 
     else:
         print('Senha incorreta.')
-        
+        tentativas += 1
+
+        if tentativas == 3:
+            print('Limite de tentativas atingido.')
+            break
 
 print('Senha correta')
