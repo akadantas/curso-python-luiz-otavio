@@ -1,5 +1,5 @@
 #exercicio 
-linguagem_maiuscula = f'{python.upper()}'
+linguagem_maiuscula = 'python'.upper()
 linguagem = 'python'
-print(linguagem)
+print(linguagem_maiuscula)
 print(linguagem)
