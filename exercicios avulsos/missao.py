@@ -13,8 +13,8 @@ else:
     recompensa = None
 
 if recompensa is not None:
-       print(f'A recompensa: {recompensa}')
-        
+    print(f'A recompensa: {recompensa}')
+
 print(f'A missão foi concluida?: {missao_concluida}')
 
 
