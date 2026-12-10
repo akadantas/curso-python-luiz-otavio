@@ -6,6 +6,7 @@ while True:
     s = input('Digite a senha do cofre: ')
 
     if s == senha:
+        print('Senha correta')
         break
 
     else:
@@ -16,4 +17,3 @@ while True:
             print('Limite de tentativas atingido.')
             break
 
-print('Senha correta')
