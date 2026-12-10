@@ -15,6 +15,6 @@ while True:
         print(f'Ainda restam {tentativas} tentativas.')
 
         if tentativas < 1:
+            print('Limite de tentativas atingido.')
             break
 
-print('Limite de tentativas atingido.')
