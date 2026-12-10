@@ -15,7 +15,5 @@ while True:
         print(f'Ainda restam {tentativas} tentativas.')
 
         if tentativas <= 0:
+            print('Limite de tentativas atingido.')
             break
-        
-
-)
