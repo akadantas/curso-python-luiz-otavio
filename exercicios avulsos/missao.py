@@ -4,11 +4,11 @@ missao_concluida = False
 recompensa = None
 
 conc = input('Você concluiu a missão? S/N').upper()
-if conc is 'S':
+if conc == 'S':
     missao_concluida = True
     recompensa = input('Digite o nome da recompensa: ')
     
-elif conc is not 'S':
+else:
     missao_concluida = False
     recompensa = None
 
