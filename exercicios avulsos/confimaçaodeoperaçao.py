@@ -6,10 +6,14 @@ while True:
 
     if confirma == 'S':
         print('Operação confirmada.')
-
+        break
+    
     elif confirma == 'N':
         print('Operação cancelada.')
+        break
 
     else:
-        print('Operação invá')
+        print('Operação inválida.')
+
+
 
