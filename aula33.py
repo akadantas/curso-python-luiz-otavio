@@ -1,6 +1,10 @@
 #exercicio 
-linguagem_maiuscula = 'python'.upper()
-linguagem = 'python'
-print(linguagem_maiuscula)
-print(linguagem)
+#linguagem = 'python'
+#print(linguagem_maiuscula)
+#print(linguagem)
 
+
+linguagem = input('Digite o nome de uma linguagem: ').upper()
+
+try:
+    
