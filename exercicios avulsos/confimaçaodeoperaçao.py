@@ -7,5 +7,9 @@ while True:
     if confirma == 'S':
         print('Operação confirmada.')
 
-    
+    elif confirma == 'N':
+        print('Operação cancelada.')
+
+    else:
+        print('Operação invá')
 
