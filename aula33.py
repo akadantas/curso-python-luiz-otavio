@@ -10,4 +10,4 @@ if linguagem == 'PYTHON':
     print('Linguagem reconhecida.')
 
 else:
-    print()
+    print('Linguagem desconhecida')
