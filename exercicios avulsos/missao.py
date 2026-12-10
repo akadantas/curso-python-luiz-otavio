@@ -12,4 +12,7 @@ elif conc is not 'S':
     missao_concluida = False
     recompensa = None
 
+print(f'A missão foi concluida?: {missao_concluida}')
+print()
+
 
