@@ -13,6 +13,7 @@ elif conc is not 'S':
     recompensa = None
 
 print(f'A missão foi concluida?: {missao_concluida}')
-print()
+print(f'A recompensa: {recompensa}')
+
 
 
