@@ -14,8 +14,7 @@ while True:
         print('Acesso BLOQUEADO.')
         print('MUITAS TENTATIVAS.')
 
-    else 
-        user == usuario_correto and passw == '1234':
+    elif user == usuario_correto and passw == senha_correta: 
         print('Login realizado com sucesso!')
         condiçao = False
 
