@@ -3,7 +3,7 @@
 usuario_correto = 'admin'
 senha_correta = '1234'
 tentativas = 0
-condiçao = True
+
 #loops e condicionais 
 
 while True:
@@ -16,7 +16,6 @@ while True:
 
     elif user == usuario_correto and passw == senha_correta: 
         print('Login realizado com sucesso!')
-        condiçao = False
 
     else:
         print('Usuário ou senha incorretos.')
