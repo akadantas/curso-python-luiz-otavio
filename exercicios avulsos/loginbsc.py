@@ -13,4 +13,8 @@ while True:
     if user == usuario_correto and passw == '1234':
         print('Login realizado com sucesso!')
 
+    else:
+        print('Usuário ou senha incorretos.')
+        tentativas += 1
+
  
