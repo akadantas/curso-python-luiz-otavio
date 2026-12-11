@@ -1,2 +1,7 @@
+#contador exercicio 
 
-while
+contador = 0 
+
+while contador < 30:
+    contador += 5
+    print(f'')
