@@ -8,6 +8,6 @@ tentativas = 0
 
 while True:
     user = input('Digite o usuário: ')
-    pass = input('Digite a senha')
+    passw = input('Digite a senha')
 
  
