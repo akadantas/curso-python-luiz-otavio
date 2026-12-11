@@ -12,11 +12,11 @@ while saldo > 0:
 
     saque = int(input('Quanto você deseja sacar?: '))
     saldo -= saque
-    print(f'Saldo: {saldo_atualizado}')
+    print(f'Saldo: {saldo}')
 
     if saque > saldo:
         print('Saldo insuficiente!')
 
     elif saldo <= 0:
-        print('')
+        print('Conta sem saldo')
 
