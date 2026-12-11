@@ -10,11 +10,11 @@ while not login_realizado:
     user = input('Digite o usuário: ')
     passw = input('Digite a senha: ')
 
-    if not login_realizado:
+    if tentativas >= 3:
         print('Acesso BLOQUEADO.')
         print('MUITAS TENTATIVAS.')
         login_realizado = True
-        
+
     elif user == usuario_correto and passw == senha_correta: 
         print('Login realizado com sucesso!')
         login_realizado = True
@@ -23,3 +23,4 @@ while not login_realizado:
         tentativas += 1
 
     
+ 
