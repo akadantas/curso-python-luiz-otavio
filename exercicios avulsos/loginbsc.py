@@ -17,4 +17,6 @@ while True:
         print('Usuário ou senha incorretos.')
         tentativas += 1
 
+    if tentativas >= 3:
+        print('')
  
