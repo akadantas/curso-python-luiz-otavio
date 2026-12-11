@@ -8,7 +8,7 @@ tentativas = 0
 
 while True:
     user = input('Digite o usuário: ')
-    passw = input('Digite a senha')
+    passw = input('Digite a senha: ')
 
     if tentativas >= 3:
         print('Acesso BLOQUEADO.')
