@@ -9,13 +9,13 @@ while contador < 30:
 saldo = 100
 
 while saldo > 0:
-
+'if saque > saldo:
+        print('Saldo insuficiente!')'
     saque = int(input('Quanto você deseja sacar?: '))
     saldo -= saque
     print(f'Saldo: {saldo}')
 
-    if saque > saldo:
-        print('Saldo insuficiente!')
+    
 
     elif saldo <= 0:
         print('Conta sem saldo')
