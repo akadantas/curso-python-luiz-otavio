@@ -13,7 +13,10 @@ while saldo > 0:
         saque = int(input('Quanto você deseja sacar?: '))
         saldo_atualizado = saldo - saque
         print(f'Saldo: {saldo_atualizado}')
-    except:
+
     if saldo <= 0:
         print(saldo_atualizado)
         print('Saldo insuficiente!')
+
+    except ValueError:
+        print('Digite um número valido')
