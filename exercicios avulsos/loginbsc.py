@@ -10,4 +10,6 @@ while True:
     user = input('Digite o usuário: ')
     passw = input('Digite a senha')
 
+    if user == usuario_correto and passw == 
+
  
