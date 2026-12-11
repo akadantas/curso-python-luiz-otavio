@@ -15,6 +15,6 @@ while saldo > 0:
     print(f'Saldo: {saldo_atualizado}')
 
     if saque <= 0:
-        print(saldo_atualizado)
+        print('Conta sem saldo.')
         print('Saldo insuficiente!')
 
