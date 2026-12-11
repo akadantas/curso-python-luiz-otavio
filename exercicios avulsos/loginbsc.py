@@ -3,10 +3,10 @@
 usuario_correto = 'admin'
 senha_correta = '1234'
 tentativas = 0
-
+login_realizado = False
 #loops e condicionais 
 
-while True:
+while:
     user = input('Digite o usuário: ')
     passw = input('Digite a senha: ')
 
