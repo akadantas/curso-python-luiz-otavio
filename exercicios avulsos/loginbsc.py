@@ -10,6 +10,7 @@ while True:
     user = input('Digite o usuário: ')
     passw = input('Digite a senha')
 
-    if user == usuario_correto and passw == 
+    if user == usuario_correto and passw == '1234':
+        print('Login realizado com sucesso!')
 
  
