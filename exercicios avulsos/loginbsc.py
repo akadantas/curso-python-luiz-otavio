@@ -1,6 +1,11 @@
 #exercicio sobre um login com while
 
 usuario_correto = 'admin'
-senha = 
+senha_correta = '1234'
+tentativas = 0
+
+#loops e condicionais 
+
+while True
 
  
