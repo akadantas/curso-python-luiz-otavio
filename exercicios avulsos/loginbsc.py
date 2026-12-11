@@ -3,7 +3,7 @@
 usuario_correto = 'admin'
 senha_correta = '1234'
 tentativas = 0
-
+condiçao = True
 #loops e condicionais 
 
 while True:
@@ -14,9 +14,10 @@ while True:
         print('Acesso BLOQUEADO.')
         print('MUITAS TENTATIVAS.')
 
-    if user == usuario_correto and passw == '1234':
+    else 
+        user == usuario_correto and passw == '1234':
         print('Login realizado com sucesso!')
-        False
+        condiçao = False
 
     else:
         print('Usuário ou senha incorretos.')
