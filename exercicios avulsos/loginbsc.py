@@ -6,7 +6,7 @@ tentativas = 0
 login_realizado = False
 #loops e condicionais 
 
-while login_realizado:
+while not login_realizado:
     user = input('Digite o usuário: ')
     passw = input('Digite a senha: ')
 
