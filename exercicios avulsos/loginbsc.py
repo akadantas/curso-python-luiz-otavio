@@ -6,7 +6,7 @@ tentativas = 0
 login_realizado = False
 #loops e condicionais 
 
-while:
+while login_realizado:
     user = input('Digite o usuário: ')
     passw = input('Digite a senha: ')
 
@@ -16,7 +16,7 @@ while:
 
     elif user == usuario_correto and passw == senha_correta: 
         print('Login realizado com sucesso!')
-
+        login_realizado = True
     else:
         print('Usuário ou senha incorretos.')
         tentativas += 1
