@@ -6,7 +6,8 @@ tentativas = 0
 login_realizado = False
 #loops e condicionais 
 
-while not login_realizado:
+while tentativas < 3 and not login_realizado:
+
     user = input('Digite o usuário: ')
     passw = input('Digite a senha: ')
 
@@ -14,10 +15,7 @@ while not login_realizado:
         print('Login realizado com sucesso!')
         login_realizado = True
 
-    elif tentativas >= 3:
-        print('Acesso BLOQUEADO.')
-        print('MUITAS TENTATIVAS.')
-        login_realizado = True
+    
 
     else:
         print('Usuário ou senha incorretos.')
