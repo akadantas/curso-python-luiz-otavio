@@ -13,13 +13,14 @@ while tentativas < 3 and not login_realizado:
 
     if user == usuario_correto and passw == senha_correta: 
         print('Login realizado com sucesso!')
-        login_realizado = True
-
-    
+        login_realizado = True   
 
     else:
         print('Usuário ou senha incorretos.')
         tentativas += 1
 
-    
- 
+
+if not login_realizado:
+    print('Acesso BLOQUEADO.')
+    print('MUITAS TENTATIVAS.')
+    login_realizado = True 
