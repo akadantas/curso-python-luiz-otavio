@@ -13,13 +13,13 @@ while True:
     if tentativas >= 3:
         print('Acesso BLOQUEADO.')
         print('MUITAS TENTATIVAS.')
-                                    
+
     if user == usuario_correto and passw == '1234':
         print('Login realizado com sucesso!')
-
-    else:
-        print('Usuário ou senha incorretos.')
-        tentativas += 1
+        False
+        else:
+            print('Usuário ou senha incorretos.')
+            tentativas += 1
 
     
  
