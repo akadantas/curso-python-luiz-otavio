@@ -2,7 +2,7 @@
 
 usuario_correto = 'admin'
 senha_correta = '1234'
-tentativas = 0
+tentativas = 1
 login_realizado = False
 #loops e condicionais 
 
@@ -10,7 +10,7 @@ while not login_realizado:
     user = input('Digite o usuário: ')
     passw = input('Digite a senha: ')
 
-    if tentativas > :
+    if tentativas > 3:
         print('Acesso BLOQUEADO.')
         print('MUITAS TENTATIVAS.')
         login_realizado = True
