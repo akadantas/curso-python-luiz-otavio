@@ -4,4 +4,4 @@ contador = 0
 
 while contador < 30:
     contador += 5
-    print(f'')
+    print(f'Pontuação: {contador}')
