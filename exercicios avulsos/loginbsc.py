@@ -6,6 +6,8 @@ tentativas = 0
 
 #loops e condicionais 
 
-while True
+while True:
+    user = input('Digite o usuário: ')
+    pass = input('Digite a senha')
 
  
