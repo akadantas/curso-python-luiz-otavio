@@ -38,7 +38,6 @@ contador = 5
 
 #loop
 while True:
-    if contador >= 0:
         saque = int(input('Digite o valor do seu saque'))
         contador -= 1
         os.system("cls" if os.name == "nt" else "clear")
