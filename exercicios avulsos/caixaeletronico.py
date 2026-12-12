@@ -24,14 +24,16 @@ while True:
             print(f'{10*'='}SAQUE{'='*10}')
             saque = int(input('Digite o valor do seu saque: R$'))
 
-            
-
-            elif saque <= 0:
+            if saque <= 0:
                 print('Você não pode sacar um valor inesxistente.')
 
             elif saque > saldo:
                 print('Você não pode sacar um valor maior do que o seu saldo.')
-            
+
+            elif saque <= saldo:
+                saldo -= saque
+                print(f'Saque de R${saque} efetuado com sucesso.')
+
             else:
                 print('SALDO INVÁLIDO')
 
