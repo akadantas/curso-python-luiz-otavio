@@ -35,12 +35,9 @@ while True:
             print(f'{'='*10}CONSULTAR SALDO{'='*10}')
             print(f'Saldo atual: ')
 
+        else:
+            print('Você digitou um número inválido!')
 
-
-
-            
-        
-
-
+    
     except ValueError:
-        pass
+        print('Digite um')
