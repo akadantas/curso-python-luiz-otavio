@@ -3,7 +3,7 @@
 saldo = 500
 sacar = True
 
-while sacar == True:
+while not sacar:
 
     try:
         menu = int(input(f'{'='*10}MENU{10*'='} \n' \
