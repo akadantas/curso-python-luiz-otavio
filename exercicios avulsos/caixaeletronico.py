@@ -26,8 +26,11 @@ while True:
             deposito = int(input('Quanto você deseja depositar: R$'))
             saldo =+ deposito
 
-            if deposito <= 0:
-                print('Você não pode depositar um valor negativo.')
+            if deposito >= 1:
+                print(f'Valor de R${deposito} depositado com sucesso!!!')
+
+            else:
+                print('')
             
         elif menu == 2:
             print(f'{10*'='}SAQUE{'='*10}')
