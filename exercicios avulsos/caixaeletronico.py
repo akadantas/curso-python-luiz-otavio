@@ -15,7 +15,8 @@ while True:
             print('Saindo...')
 
         elif menu == 2:
-            print(f'{}')
+            print(f'{10*'='}SAQUE{'='*10}')
+            saque = 
 
         
 
