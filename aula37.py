@@ -29,14 +29,18 @@ Loop infinito -> Quando um código não tem fim
 
 #exercicio avulso de caixa eletronico com saque limitado com continue
 
+#bibliotecas
+import os
+
 #variaveis
 saldo = 1000
 contador = 5
 
 #loop
 while True:
-    if contador 
-    saque = int(input(''))
+    if contador <= 0:
+
+        saque = int(input('Digite o valor do seu saque'))
 
 
 
