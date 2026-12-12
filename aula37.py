@@ -37,10 +37,14 @@ saldo = 1000
 contador = 5
 
 #loop
-while True:
-        saque = int(input('Digite o valor do seu saque'))
-        contador -= 1
-        os.system("cls" if os.name == "nt" else "clear")
+while contador >= 1:
+
+    saque = int(input('Digite o valor do seu saque'))
+    contador -= 1
+    os.system("cls" if os.name == "nt" else "clear")
+
+    if saque <= 0:
+        continue
 
 
 
