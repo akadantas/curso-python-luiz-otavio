@@ -31,6 +31,9 @@ while True:
             else:
                 print('SALDO INVÁLIDO')
 
+        elif menu == 1:
+            print('')
+
 
 
 
