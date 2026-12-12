@@ -13,7 +13,7 @@ while sacar == True:
     'R: '))
 
         if menu == 3:
-            
+            sacar == False
 
         
 
