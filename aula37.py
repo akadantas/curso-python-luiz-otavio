@@ -44,7 +44,10 @@ while contador >= 1:
     os.system("cls" if os.name == "nt" else "clear")
 
     if saque <= 0:
+        print('Não é possivel sacar esse valor.')
         continue
+
+    
 
 
 
