@@ -20,7 +20,10 @@ while True:
         if menu == 4:
             print('Saindo...')
             break
-        
+
+        elif menu == 3:
+            print(f'{10*'='}DEPOSITO{'='*10}')
+
             
         elif menu == 2:
             print(f'{10*'='}SAQUE{'='*10}')
@@ -35,8 +38,6 @@ while True:
             elif saque <= saldo:
                 saldo -= saque
                 print(f'Saque de R${saque} efetuado com sucesso.')
-
-        
 
         elif menu == 1:
             print(f'{'='*10}CONSULTAR SALDO{'='*10}')
