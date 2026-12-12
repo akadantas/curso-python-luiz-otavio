@@ -1,9 +1,8 @@
 #exercicio caixa eletronico
 
 saldo = 500
-sacar = True
 
-while not sacar:
+while True:
 
     try:
         menu = int(input(f'{'='*10}MENU{10*'='} \n' \
@@ -13,7 +12,9 @@ while not sacar:
     'R: '))
 
         if menu == 3:
-            sacar == False
+            print('Saindo...')
+
+        elif
 
         
 
