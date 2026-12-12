@@ -30,7 +30,7 @@ while True:
                 print(f'Valor de R${deposito} depositado com sucesso!!!')
 
             else:
-                print('')
+                print('Você não pode depositar um valor negativo ou igual a zero.')
             
         elif menu == 2:
             print(f'{10*'='}SAQUE{'='*10}')
