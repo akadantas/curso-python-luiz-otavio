@@ -5,8 +5,8 @@ sacar = True
 
 while sacar == True:
 
-    menu = input('MENU:' \n
-    'Consultar saldo: 1' /n
-    'Sacar Dinheiro: 2' \
-    'Sair: 3' \n
+    menu = input('MENU: \n' \
+    'Consultar saldo: 1 \n' \
+    'Sacar Dinheiro: 2 \n' \
+    'Sair: 3 \n' \
     'R: ')
