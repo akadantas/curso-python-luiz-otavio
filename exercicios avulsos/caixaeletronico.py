@@ -1,4 +1,6 @@
 #exercicio caixa eletronico
+import os
+
 
 saldo = 500
 
