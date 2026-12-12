@@ -13,12 +13,13 @@ while True:
     'Sacar Dinheiro: 2 \n' \
     'Sair: 3 \n' \
     'R: '))
-        os.system("cls" if os.name == "nt" else "clear")
         
+        os.system("cls" if os.name == "nt" else "clear")
+
         if menu == 3:
             print('Saindo...')
             break
-
+            
         elif menu == 2:
             print(f'{10*'='}SAQUE{'='*10}')
             saque = int(input('Digite o valor do seu saque: R$'))
@@ -26,7 +27,8 @@ while True:
             if saque <= saldo:
                 sacou = saque - saldo
                 print(f'Saque de R${saque} efetuado com sucesso.')
-
+                
+            os.system("cls" if os.name == "nt" else "clear")
         
 
 
