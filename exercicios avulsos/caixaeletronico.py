@@ -27,7 +27,13 @@ while True:
             if saque <= saldo:
                 sacou = saque - saldo
                 print(f'Saque de R${saque} efetuado com sucesso.')
-                
+
+            els:
+
+
+
+
+            
             os.system("cls" if os.name == "nt" else "clear")
         
 
