@@ -11,15 +11,16 @@ while True:
         menu = int(input(f'{'='*10}MENU{10*'='} \n' \
     'Consultar saldo: 1 \n' \
     'Sacar Dinheiro: 2 \n' \
-    'Sair: 3 \n' \
-    'Depositar: 4 \n' \
+    'Depositar: 3 \n' \
+    'Sair: 4 \n' \
     'R: '))
         
         os.system("cls" if os.name == "nt" else "clear")
 
-        if menu == 3:
+        if menu == 4:
             print('Saindo...')
             break
+        
             
         elif menu == 2:
             print(f'{10*'='}SAQUE{'='*10}')
@@ -34,6 +35,8 @@ while True:
             elif saque <= saldo:
                 saldo -= saque
                 print(f'Saque de R${saque} efetuado com sucesso.')
+
+        
 
         elif menu == 1:
             print(f'{'='*10}CONSULTAR SALDO{'='*10}')
