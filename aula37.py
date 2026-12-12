@@ -27,6 +27,14 @@ Loop infinito -> Quando um código não tem fim
 
 
 
-#exercicio 
+#exercicio avulso de caixa eletronico com saque limitado com continue
+
+#variaveis
+saldo = 1000
+
+#loop
+
+
+
 
 
