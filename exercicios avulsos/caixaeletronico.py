@@ -14,7 +14,8 @@ while True:
         if menu == 3:
             print('Saindo...')
 
-        elif
+        elif menu == 2:
+            print(f'{}')
 
         
 
