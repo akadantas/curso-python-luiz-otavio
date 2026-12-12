@@ -31,10 +31,9 @@ Loop infinito -> Quando um código não tem fim
 
 #variaveis
 saldo = 1000
-
 #loop
 while True:
-    
+
 
 
 
