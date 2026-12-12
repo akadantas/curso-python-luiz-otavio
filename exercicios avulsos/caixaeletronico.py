@@ -4,6 +4,9 @@ import os
 
 #variaveis
 saldo = 500
+saque = 0
+saldo_atual = saldo - saque
+
 
 #loop
 while True:
