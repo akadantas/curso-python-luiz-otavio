@@ -20,21 +20,19 @@ while True:
             print('Saindo...')
             break
             
-        elif menu == 1:
-            print(f'{'='*10}CONSULTAR SALDO{'='*10}')
-            print(f'Saldo atual: {saldo_atual}')
-
         elif menu == 2:
             print(f'{10*'='}SAQUE{'='*10}')
             saque = int(input('Digite o valor do seu saque: R$'))
 
             if saque <= saldo:
-                saldo_atual = saldo - saque
-                saldo_atual = saldo
-                print(f'Saque de R${saldo} efetuado com sucesso.')
+                print(f'Saque de R${saque} efetuado com sucesso.')
 
             else:
                 print('SALDO INVÁLIDO')
+
+        elif menu == 1:
+            print(f'{'='*10}CONSULTAR SALDO{'='*10}')
+            print(f'Saldo atual: {saldo_atual}')
 
         else:
             print('Você digitou um número inválido!')
