@@ -31,9 +31,12 @@ Loop infinito -> Quando um código não tem fim
 
 #variaveis
 saldo = 1000
+contador = 5
+
 #loop
 while True:
-
+    if contador 
+    saque = int(input(''))
 
 
 
