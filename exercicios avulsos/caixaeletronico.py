@@ -33,6 +33,7 @@ while True:
 
         elif menu == 1:
             print(f'{'='*10}CONSULTAR SALDO{'='*10}')
+            print(f'Saldo atual: ')
 
 
 
