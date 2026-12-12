@@ -17,7 +17,9 @@ while True:
         elif menu == 2:
             print(f'{10*'='}SAQUE{'='*10}')
             saque = int(input('Digite o valor do seu saque: R$'))
-            
+
+            if saque <= saldo:
+                sacou = saque - saldo:
 
         
 
