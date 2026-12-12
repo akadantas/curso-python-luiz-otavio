@@ -24,10 +24,10 @@ while True:
         elif menu == 3:
             print(f'{10*'='}DEPOSITO{'='*10}')
             deposito = int(input('Quanto você deseja depositar: R$'))
-            saldo =+ deposito
-
+        
             if deposito >= 1:
                 print(f'Valor de R${deposito} depositado com sucesso!!!')
+                saldo += deposito
 
             else:
                 print('Você não pode depositar um valor negativo ou igual a zero.')
