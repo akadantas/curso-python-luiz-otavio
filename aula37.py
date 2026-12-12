@@ -1,0 +1,2 @@
+@@ -0,0 +1,26 @@"""Repetiçõeswhile (enquanto)Executa uma ação enquanto uma condição for verdadeiraLoop infinito -> Quando um código não tem fim"""contador = 0while contador <= 100:    contador += 1    if contador == 6:        print('Não vou mostrar o 6.')        continue    if contador >= 10 and contador <= 27:        print('Não vou mostrar o', contador)        continue    print(contador)    if contador == 40:        breakprint('Acabou')
+2 commit commentsComments2
