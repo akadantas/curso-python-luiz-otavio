@@ -1,4 +1,8 @@
 #exercicio caixa eletronico
 
 saldo = 500
-sacar = 
+sacar = True
+
+while sacar == True:
+
+    consultar_saldo:
