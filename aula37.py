@@ -33,7 +33,8 @@ Loop infinito -> Quando um código não tem fim
 saldo = 1000
 
 #loop
-
+while True:
+    
 
 
 
