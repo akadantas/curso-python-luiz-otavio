@@ -19,7 +19,8 @@ while True:
             saque = int(input('Digite o valor do seu saque: R$'))
 
             if saque <= saldo:
-                sacou = saque - saldo:
+                sacou = saque - saldo
+                print(f'Saque de R${saque} efetuado com sucesso.')
 
         
 
