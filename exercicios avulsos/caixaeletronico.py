@@ -32,7 +32,7 @@ while True:
                 print('SALDO INVÁLIDO')
 
         elif menu == 1:
-            print(f'{'='*10}CONSULTAR SALDO{}')
+            print(f'{'='*10}CONSULTAR SALDO{'='*10}')
 
 
 
