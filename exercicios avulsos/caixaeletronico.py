@@ -5,4 +5,6 @@ sacar = True
 
 while sacar == True:
 
-    consultar_saldo:
+    menu = input('MENU: \
+    Consultar saldo: 1' \
+    '')
