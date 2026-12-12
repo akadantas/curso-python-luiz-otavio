@@ -12,6 +12,7 @@ while True:
     'Consultar saldo: 1 \n' \
     'Sacar Dinheiro: 2 \n' \
     'Sair: 3 \n' \
+    'Depositar: 4 \n' \
     'R: '))
         
         os.system("cls" if os.name == "nt" else "clear")
