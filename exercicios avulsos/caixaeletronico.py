@@ -25,7 +25,7 @@ while True:
             saque = int(input('Digite o valor do seu saque: R$'))
 
             if saque <= saldo:
-                saldo_atual = saldo - saque
+        saldo_atual = saldo - saque
                 print(f'Saque de R${saque} efetuado com sucesso.')
                 
             else:
@@ -33,7 +33,7 @@ while True:
 
         elif menu == 1:
             print(f'{'='*10}CONSULTAR SALDO{'='*10}')
-            print(f'Saldo atual: R${saldo_atual}')
+            print(f'Saldo atual: R${saldo}')
 
         else:
             print('Você digitou um número inválido!')
