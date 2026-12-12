@@ -11,3 +11,12 @@ while sacar == True:
     'Sacar Dinheiro: 2 \n' \
     'Sair: 3 \n' \
     'R: '))
+
+        if menu == 3:
+            
+
+        
+
+
+    except ValueError:
+        pass
