@@ -23,7 +23,7 @@ while True:
 
         elif menu == 3:
             print(f'{10*'='}DEPOSITO{'='*10}')
-
+            deposito = float
             
         elif menu == 2:
             print(f'{10*'='}SAQUE{'='*10}')
