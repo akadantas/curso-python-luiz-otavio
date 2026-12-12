@@ -4,9 +4,6 @@ import os
 
 #variaveis
 saldo = 500
-saque = 0
-saldo_atual = saldo - saque
-
 
 #loop
 while True:
@@ -28,14 +25,15 @@ while True:
             saque = int(input('Digite o valor do seu saque: R$'))
 
             if saque <= saldo:
+                saldo_atual = saldo - saque
                 print(f'Saque de R${saque} efetuado com sucesso.')
-
+                
             else:
                 print('SALDO INVÁLIDO')
 
         elif menu == 1:
             print(f'{'='*10}CONSULTAR SALDO{'='*10}')
-            print(f'Saldo atual: {saldo_atual}')
+            print(f'Saldo atual: R${saldo_atual}')
 
         else:
             print('Você digitou um número inválido!')
