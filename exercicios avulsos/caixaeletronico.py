@@ -27,7 +27,8 @@ while True:
             if saque <= saldo:
                 saldo -= saque
                 print(f'Saque de R${saque} efetuado com sucesso.')
-                  
+
+            elif saque >
             else:
                 print('SALDO INVÁLIDO')
 
