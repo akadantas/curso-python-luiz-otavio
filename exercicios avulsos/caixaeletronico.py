@@ -28,7 +28,9 @@ while True:
                 saldo -= saque
                 print(f'Saque de R${saque} efetuado com sucesso.')
 
-            elif saque >
+            elif saque <= 0:
+                print('Você não pode sacar um valor inesxistente')
+            
             else:
                 print('SALDO INVÁLIDO')
 
