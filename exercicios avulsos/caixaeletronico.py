@@ -5,8 +5,9 @@ sacar = True
 
 while sacar == True:
 
-    menu = input(f'{'='*10}MENU{10*'='} \n' \
+    try:
+        menu = int(input(f'{'='*10}MENU{10*'='} \n' \
     'Consultar saldo: 1 \n' \
     'Sacar Dinheiro: 2 \n' \
     'Sair: 3 \n' \
-    'R: ')
+    'R: '))
