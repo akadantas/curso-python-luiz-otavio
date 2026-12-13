@@ -39,7 +39,7 @@ contador = 5
 #loop
 while contador >= 1:
 
-    saque = int(input('Digite o valor do seu saque'))
+    saque = int(input('Digite o valor do seu saque: R$'))
     contador -= 1
     os.system("cls" if os.name == "nt" else "clear")
 
@@ -55,7 +55,7 @@ while contador >= 1:
         print('SAQUE APROVADO!!!')
         saldo -= saque
         print(f'Saque de R${saque} efetuado com sucesso!!!')
-        print(f'Saldo atual')
+        print(f'Saldo atual: R${saldo}')
 
 
 
