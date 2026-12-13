@@ -20,8 +20,9 @@ contador = 1
 tabuada = int(input('Digite o número da tabuada que você deseja ver: '))
 
 while contador <= 10:
-    print(contador)
-    
+    print(f'{tabuada} x {contador}')
+    contador += 1
+
 
 
 
