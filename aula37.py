@@ -45,15 +45,18 @@ while contador >= 1:
 
     if saque <= 0:
         print('Não é possivel sacar esse valor.')
+        contador -= 1
         continue
 
     elif saque > 500:
         print('Seu saque ultrapassou o seu saldo.')
+        contador -= 1
         continue
 
     else:
         print('SAQUE APROVADO!!!')
         saldo -= saque
+        contador
         print(f'Saque de R${saque} efetuado com sucesso!!!')
         print(f'Saldo atual: R${saldo}')
 
