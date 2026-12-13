@@ -45,13 +45,10 @@ while contador >= 1:
 
     if saque > saldo:
         print('Você não pode ficar com o saldo negativo.')
+        continue
 
     elif saque <= 0:
         print('Não é possivel sacar esse valor.')
-        continue
-
-    elif saque > 1000:
-        print('Seu saque ultrapassou o seu saldo.')
         continue
 
     else:
