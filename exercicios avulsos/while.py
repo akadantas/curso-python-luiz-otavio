@@ -6,11 +6,15 @@
 #     contador += 1
 #     print(contador)
 
-contador = 5
+# contador = 5
 
-while contador >= 1:
-    print(contador)
-    contador -= 1
+# while contador >= 1:
+#     print(contador)
+#     contador -= 1
 
-print('FIM')
+# print('FIM')
    
+
+contador = 1
+
+tabuada = int(input(''))
