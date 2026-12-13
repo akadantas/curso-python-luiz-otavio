@@ -19,13 +19,11 @@ contador = 1
 
 tabuada = int(input('Digite o número da tabuada que você deseja ver: '))
 
-while contador <= 10:
+while contador <= 5:
     print(f'{tabuada} x {contador} = {tabuada * contador}')
     contador += 1
 
-    
-
 print('='*30)
 
-
+    
 
