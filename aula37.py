@@ -53,7 +53,9 @@ while contador >= 1:
 
     else:
         print('SAQUE APROVADO!!!')
-        sa -= 
+        saldo -= saque
+        print(f'Saque de R${saque} efetuado com sucesso!!!')
+        print(f'Saldo atual')
 
 
 
