@@ -26,7 +26,8 @@ while contador <= 5:
     contador += 1
 
 
-    print(f'TABUADA DO ')
+    print(f'TABUADA DO {tabuada2}')
+    
 
 
 print('='*30)
