@@ -51,7 +51,9 @@ while contador >= 1:
         print('Seu saque ultrapassou o seu saldo.')
         continue
 
-    
+    else:
+        print('SAQUE APROVADO!!!')
+        sa -= 
 
 
 
