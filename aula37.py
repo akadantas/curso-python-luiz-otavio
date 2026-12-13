@@ -43,10 +43,9 @@ while contador >= 1:
     contador -= 1
     os.system("cls" if os.name == "nt" else "clear")
 
-    if saldo <= 0:
+    if saque > saldo:
         print('Você não pode ficar com o saldo negativo.')
-        saldo -= saque
-        
+
     elif saque <= 0:
         print('Não é possivel sacar esse valor.')
         continue
