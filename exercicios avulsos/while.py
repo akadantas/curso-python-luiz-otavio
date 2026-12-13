@@ -17,14 +17,16 @@
 
 contador = 1
 
-tabuada = int(input('Digite o número da tabuada que você deseja ver: '))
+tabuada1 = int(input('Digite o número da tabuada que você deseja ver: '))
+tabuada2 = int(input('Digite o segundo número que você quer a tabuada: '))
 
 while contador <= 5:
-    print(f'{tabuada} x {contador} = {tabuada * contador}')
+    print(f'{tabuada1} x {contador} = {tabuada1 * contador}')
     contador += 1
 
 print('='*30)
 
+    print(f'')
     
     
 
