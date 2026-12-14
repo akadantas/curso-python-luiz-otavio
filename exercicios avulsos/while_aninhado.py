@@ -1,6 +1,6 @@
 #exercicios while aninhados
 
-
+letras = 1
 grupo = 1
 numero = 1
 
