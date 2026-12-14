@@ -4,10 +4,10 @@
 grupo = 1
 numero = 1
 
-
-while grupo <= 2:
+print('A')
+while grupo <= 3:
     numero = 1
-
+    
     while numero <= 3:
         print(numero)
         numero += 1
