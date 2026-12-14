@@ -8,7 +8,8 @@ repetiçao = 1
 while repetiçao <= 3:
     print(repete1)
     repete1 += 1
-    repetiçao += 1
+
+    if repeticao == 3:
 
 
     while repete2 <= 3:
