@@ -4,4 +4,6 @@ nome = 'José Victor'
 
 indice = 0
 
-while indice  
+while indice < len(nome):
+    print(nome[indice])
+    indice += 1
