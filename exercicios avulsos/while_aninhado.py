@@ -1,0 +1,4 @@
+#exercicios while aninhados
+
+
+numero
