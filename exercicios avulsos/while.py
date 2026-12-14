@@ -20,13 +20,15 @@ contador2 = 1
 tabuada1 = int(input('Digite o número da tabuada que você deseja ver: '))
 tabuada2 = int(input('Digite o segundo número que você quer a tabuada: '))
 
-while contador1 <= 5 and contador2 <= 5:
+while contador1 <= 5:
 
     print(f'{tabuada1} x {contador1} = {tabuada1 * contador1}')
-    print(f'{tabuada2} x {contador2} = {tabuada2 * contador2}')
+    
     contador1 += 1
     contador2 += 1
 
+while contador2 <= 5:
+    print(f'{tabuada2} x {contador2} = {tabuada2 * contador2}')
 
 print('='*30)
 
