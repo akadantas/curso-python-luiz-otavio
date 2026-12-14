@@ -5,11 +5,10 @@ repete1 = 1
 repete2 = 1
 repeticao = 1
 
-while repetiçao <= 3:
+while repeticao <= 3:
 
     if repeticao == 3:
         repeat == repete1
-
     else:
         repeat == repete2
 
