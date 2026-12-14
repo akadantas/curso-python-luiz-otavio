@@ -6,7 +6,6 @@ numero = 1
 
 while letras <= 3:
     numero = 1
-    letras += 1
 
     if letras == 1:
         print('A')
