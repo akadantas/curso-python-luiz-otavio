@@ -28,8 +28,8 @@ while contador2 <= 5:
     print(f'{tabuada2} x {contador2} = {tabuada2 * contador2}')
     contador2 += 1
 
-
-    
+    if contador1 >= 5:
+        pass
     while contador1 <= 5:
         print(f'{tabuada1} x {contador1} = {tabuada1 * contador1}')  
         contador1 += 1
