@@ -8,11 +8,11 @@ repeticao = 1
 while repeticao <= 3:
 
     if repeticao == 3:
-        repeat == repete1
+        repeticao == repete1
     else:
-        repeat == repete2
+        repeticao == repete2
 
-    while repete2 <= 3:
+    while repeticao <= 3:
         print(repete1)
         repete1 += 1 
         print(repete2)
