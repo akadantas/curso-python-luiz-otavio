@@ -27,7 +27,7 @@ while contador <= 5:
 
 
     print(f'TABUADA DO {tabuada2}')
-    print(f'{tabuada} * {contador} = {tabua}')
+    print(f'{tabuada2} x {contador} = {tabuada2 * contador}')
 
 
 print('='*30)
