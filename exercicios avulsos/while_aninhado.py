@@ -2,8 +2,9 @@
 
 
 grupo = 1
-repete = 1
+numero = 1
 
 
-while grupo == 1:
-    
+while grupo < 2:
+    print(numero)
+    numero
