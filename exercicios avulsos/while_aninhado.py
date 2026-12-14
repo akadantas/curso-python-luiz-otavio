@@ -1,7 +1,7 @@
 #exercicios while aninhados
 
 
-grupo = 0
+grupo = 1
 numero = 1
 
 
