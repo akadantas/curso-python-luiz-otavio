@@ -8,6 +8,6 @@ novo_nome = 0
 
 while indice < len(nome):
     letra = (nome[indice])
-    print(letra)
+    print(f'{letra} *')
     indice += 1
     
