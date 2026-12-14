@@ -24,6 +24,7 @@ tabuada2 = int(input('Digite o segundo número que você quer a tabuada: '))
 print(f'TABUADA DO {tabuada1}')
 while contador1 <= 5:
 
+    
     print(f'{tabuada1} x {contador1} = {tabuada1 * contador1}')  
     contador1 += 1
 
