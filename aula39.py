@@ -3,7 +3,9 @@
 nome = 'José Victor'
 
 indice = 0
+novo_nome = 0 
+
 
 while indice < len(nome):
-    print(nome[indice])
+    letra = (nome[indice])
     indice += 1
