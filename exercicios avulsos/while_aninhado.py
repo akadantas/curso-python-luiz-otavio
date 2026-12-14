@@ -1,11 +1,10 @@
 #exercicios while aninhados
 
-letras = 0
-grupo = 1
+letras = 1
 numero = 1
 
 
-while grupo <= 3:
+while letras <= 3:
     numero = 1
     letras += 1
 
@@ -20,5 +19,5 @@ while grupo <= 3:
         print(numero)
         numero += 1
         
-    grupo += 1
+    letras += 1
 
