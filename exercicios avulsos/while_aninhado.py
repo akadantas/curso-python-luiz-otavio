@@ -8,9 +8,9 @@ numero = 1
 while grupo <= 2:
     numero = 1
 
-    while grupo <= 1:
+    while numero <= 3:
         print(numero)
-        print(numero)
+        numero += 1
         
     grupo += 1
 
